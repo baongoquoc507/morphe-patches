@@ -59,6 +59,9 @@ Second \"item\" text"</string>
   <string name="morphe_hide_feed_flyout_menu_title">ফিড ফ্লাইটমেন্যু ফিল্টার চালু করুন</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_title">ফিড ফ্লাইটমেন্যু ফিল্টার</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_summary">নতুন লাইন দ্বারা পৃথক করা ফিল্টার করতে ফ্লাইআউট মেনু নামগুলি প্রবেশ করুন</string>
+  <string name="morphe_hide_account_menu_title">লাইব্রেরি সক্ষম করুন / আপনি নিচের মেনু ফিল্টার</string>
+  <string name="morphe_hide_account_menu_filter_strings_title">লাইব্রেরি সক্ষম করুন / আপনি নিচের মেনু ফিল্টার</string>
+  <string name="morphe_hide_account_menu_filter_strings_summary">নতুন লাইন দ্বারা পৃথক করা লাইব্রেরি / আপনি নিচের মেনু নাম লিখুন</string>
   <string name="morphe_hide_album_cards_title">অ্যালবাম কার্ড লুকান</string>
   <string name="morphe_hide_album_cards_summary">শিল্পীর বিবরণের নীচে অ্যালবাম কার্ডগুলি লুকিয়ে রাখে</string>
   <string name="morphe_hide_artist_cards_title">আর্টিস্ট কার্ড লুকান</string>
@@ -111,9 +114,7 @@ Second \"item\" text"</string>
   <!-- https://logos.fandom.com/wiki/YouTube/Yoodles -->
   <string name="morphe_hide_youtube_doodles_title">YouTube Doodles छिपाएँ</string>
   <string name="morphe_hide_youtube_doodles_summary">YouTube লোগোতে ঋতুভিত্তিক এবং ইভেন্ট-ভিত্তিক অ্যানিমেশন লুকায়</string>
-  <string name="morphe_hide_youtube_doodles_user_dialog_message">"YouTube Doodles বছর কয়েক দিনের জন্য বিশ্বের বিভিন্ন স্থানে দেখানো হয়।
-
-YouTube Doodles দেখানো কাস্টম হেডার প্রদর্শন বন্ধ করতে পারে।"</string>
+  <string name="morphe_hide_youtube_doodles_user_dialog_message">YouTube ডूडল দেখা কাস্টম হেডারগুলি দেখানো থেকে আটকাতে পারে।</string>
   <string name="morphe_hide_channel_bar_title">চ্যানেল বার লুকান</string>
   <string name="morphe_hide_channel_watermark_title">চ্যানেল জলছাপ লুকান</string>
   <string name="morphe_hide_crowdfunding_box_title">গণ-অর্থায়ন বাক্স লুকান</string>
@@ -123,12 +124,12 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <!-- 'Join' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the video player for certain videos. -->
   <string name="morphe_hide_join_membership_button_title">যোগদান বোতাম লুকান</string>
-  <string name="morphe_hide_live_chat_donators_bar_title">লাইভ চ্যাট ডোনেটরস বার লুকানো</string>
   <!-- 'Live chat replay' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears when in fullscreen for live streamed videos after opening live chat. -->
   <string name="morphe_hide_live_chat_replay_button_title">লুকান \'লাইভ চ্যাট রিপ্লে\' বোতাম</string>
   <string name="morphe_hide_live_chat_replay_button_summary">ফুলস্ক্রিন মোডে চ্যাট রিপ্লে বোতামটি লুকায়</string>
   <string name="morphe_hide_medical_panels_title">মেডিকেল প্যানেল লুকান</string>
+  <string name="morphe_hide_snackbar_title">স্ন্যাকবার লুকান</string>
   <string name="morphe_hide_subscribers_community_guidelines_title">সাবস্ক্রাইবার নির্দেশিকা লুকান</string>
   <string name="morphe_hide_timed_reactions_title">সময় অনুযায়ী প্রতিক্রিয়া লুকান</string>
   <string name="morphe_hide_timed_reactions_summary">মন্তব্য এবং লাইভ চ্যাট বিভাগে ইমোজি দিয়ে প্রতিক্রিয়া জানানোর বৈশিষ্ট্যটি লুকায়</string>
@@ -188,10 +189,9 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_comments_screen_title">মন্তব্য</string>
   <string name="morphe_comments_screen_summary">মন্তব্য বিভাগে কোন উপাদানগুলি প্রদর্শিত হবে তা নির্বাচন করুন</string>
   <string name="morphe_hide_comments_carousel_title">Enable comments carousel filter</string>
-  <string name="morphe_hide_comments_carousel_user_dialog_message">"নোট:
-• ক্যারোসেল আইটেমের সঠিক নাম অবশ্যই লিখতে হবে (যেমন। জিজ্ঞাসা করুন, এই ভিডিওটি হাইলাইট করুন, YouTube Music-এ শুনুন ইত্যাদি)।
-• ক্যারোসেল আইটেম লুকানো অপ্রত্যাশিত পার্শ্ব প্রতিক্রিয়া ফেলতে পারে।
-• যদি সমস্ত ক্যারোসেল আইটেম লুকানো হয়, তাহলে সম্পূর্ণ কমেন্ট বিভাগও লুকানো হবে।"</string>
+  <string name="morphe_hide_comments_carousel_summary">"• ক্যারোসেল আইটেমের সঠিক নাম লিখুন (যেমন: জিজ্ঞাসা করুন, এই ভিডিওটি হাইপ করুন, YouTube Music-এ শুনুন, ইত্যাদি)
+• ক্যারোসেল আইটেম লুকানোর ফলে অপ্রত্যাশিত পার্শ্বপ্রতিক্রিয়া হতে পারে
+• যদি সমস্ত ক্যারোসেল আইটেম লুকানো থাকে, তাহলে সম্পূর্ণ মন্তব্য বিভাগটিও লুকানো হবে।"</string>
   <string name="morphe_hide_comments_carousel_filter_strings_title">Comments carousel filter</string>
   <string name="morphe_hide_comments_carousel_filter_strings_summary">মন্তব্য ক্যারোসেল নামগুলি ফিল্টার করতে নতুন লাইন দ্বারা পৃথক করুন</string>
   <string name="morphe_hide_comments_ai_chat_summary_title">এআই চ্যাট সারাংশ লুকান</string>
@@ -205,6 +205,7 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_hide_comments_create_a_short_button_title">\'Short তৈরি করুন\' বোতাম লুকান</string>
   <string name="morphe_hide_comments_emoji_and_timestamp_buttons_title">ইমোজি এবং টাইমস্ট্যাম্প বোতামগুলি লুকান</string>
   <string name="morphe_hide_comments_info_button_title">লুকান তথ্য বোতাম</string>
+  <string name="morphe_hide_comments_live_chat_donators_bar_title">লাইভ চ্যাট দাতা বারটি লুকান</string>
   <string name="morphe_hide_comments_preview_comment_title">মন্তব্যের পূর্বরূপ লুকান</string>
   <string name="morphe_hide_comments_preview_comment_summary">পুরো মন্তব্য বিভাগ খোলার আগে ভিডিওর নিচে মন্তব্য প্রিভিউ লুকায়</string>
   <string name="morphe_hide_comments_thanks_button_title">ধন্যবাদ বাটন লুকান</string>
@@ -218,15 +219,15 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_custom_filter_strings_summary">ফিল্টার করার জন্য উপাদান পাথ বিল্ডার স্ট্রিং-এর তালিকা, নতুন লাইন দ্বারা পৃথক করা হয়েছে</string>
   <string name="morphe_custom_filter_toast_invalid_syntax">ত্রুটিপূর্ণ কাস্টম ফিল্টার: %s</string>
   <string name="morphe_hide_view_count_title">দেখার সংখ্যা লুকান</string>
-  <!-- Translations should match the language used in 'morphe_hide_upload_time_user_dialog_message'. -->
-  <string name="morphe_hide_view_count_user_dialog_message">"সীমাবদ্ধতা:
-• Shorts শেল্ফ, চ্যানেল পেজ এবং অনুসন্ধানের ফলাফলে এখনও দেখার সংখ্যা দেখানো হতে পারে।
+  <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
+  <string name="morphe_hide_view_count_summary">"সীমাবদ্ধতা:
+• Shorts শেল্ফ, চ্যানেল পেজ এবং অনুসন্ধানের ফলাফলে এখনও দেখার সংখ্যা দেখানো হতে পারে
 • এই বৈশিষ্ট্যটি অটোমোটিভ লেআউটের সাথে কাজ করে না।"</string>
   <string name="morphe_hide_upload_time_title">আপলোডের সময় লুকান</string>
-  <!-- Translations should match the language used in 'morphe_hide_view_count_user_dialog_message'. -->
-  <string name="morphe_hide_upload_time_user_dialog_message">"সীমাবদ্ধতা:
-• Shorts শেলফ, চ্যানেল পেজ এবং সার্চ ফলাফলে এখনও আপলোডের সময় দেখানো হতে পারে।
-• এই বৈশিষ্ট্যটি অটোমোটিভ লেআউটের সাথে কাজ করে না।"</string>
+  <!-- Translations should match the language used in 'morphe_hide_view_count_summary'. -->
+  <string name="morphe_hide_upload_time_summary">"সীমাবদ্ধতা:
+• Shorts শেলফ, চ্যানেল পেজ এবং সার্চ ফলাফলে এখনও আপলোডের সময় দেখানো হতে পারে
+• এই বৈশিষ্ট্যটি অটোমোটিভ ফর্ম ফ্যাক্টরের সাথে কাজ করে না"</string>
   <string name="morphe_hide_keyword_content_screen_title">কিওয়ার্ড ফিল্টার</string>
   <string name="morphe_hide_keyword_content_screen_summary">ফিড এবং অনুসন্ধানে ভিডিও লুকানোর জন্য নির্দিষ্ট শব্দ বা বাক্যাংশ নির্বাচন করুন</string>
   <string name="morphe_hide_keyword_content_home_title">কীওয়ার্ড ব্যবহার করে প্রধান পাতার ভিডিও লুকান</string>
@@ -279,7 +280,7 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_copy_video_url_button_timestamp_summary">\'ভিডিও URL কপি করুন\' বোতামের ট্যাপ এবং ট্যাপ-এন্ড-হোল্ড অ্যাকশনগুলি বিপরীত করে।</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">দর্শকের বিচক্ষণতা ডায়ালগ সরান</string>
-  <string name="morphe_remove_viewer_discretion_dialog_user_dialog_message">এটি বয়সের সীমাবদ্ধতাকে বাইপাস করে না। এটা শুধু স্বয়ংক্রিয়ভাবে গ্রহণ করে।</string>
+  <string name="morphe_remove_viewer_discretion_dialog_summary">এটি বয়সের সীমাবদ্ধতাকে বাইপাস করে না। এটা শুধু স্বয়ংক্রিয়ভাবে গ্রহণ করে।</string>
   <!-- layout.hide.signintotv.disableSignInToTVPopupPatch -->
   <string name="morphe_disable_sign_in_to_tv_popup_title">টিভিতে সাইন ইন পপআপ অক্ষম করুন</string>
   <!-- interaction.doubletap.disableDoubleTapActionsPatch -->
@@ -345,9 +346,36 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_dismiss_player_not_available_toast">ভিডিও আইডি পাওয়া যাচ্ছে না। অনুগ্রহ করে ম্যানুয়ালি ভিডিওটি রিলোড করুন</string>
   <!-- interaction.savetowatchlater.saveToWatchLaterPatch -->
   <string name="morphe_save_to_watch_later_button_title">পরে দেখার জন্য সেভ বোতাম দেখান</string>
+  <string name="morphe_save_to_watch_later_button_summary">ভিডিওটি পরে দেখার জন্য टैप করুন, সারির বিকল্পগুলির জন্য टैপ করে ধরে রাখুন</string>
   <string name="morphe_save_to_watch_later_success_toast">ভিডিওটি সফলভাবে পরে দেখার প্লেলিস্টে সেভ করা হয়েছে</string>
   <string name="morphe_save_to_watch_later_already_exists_toast">এই ভিডিওটি ইতিমধ্যেই পরে দেখার প্লেলিস্টে সেভ করা আছে</string>
   <string name="morphe_save_to_watch_later_error_toast">এই ভিডিওটি পরে দেখার প্লেলিস্টে সেভ করা যায়নি</string>
+  <string name="morphe_queue_restore_title">সেশনগুলির মধ্যে সারি রাখুন</string>
+  <string name="morphe_queue_restore_summary">অ্যাপ পুনরায় চালু করার পরেও সারিটি রাখা হবে</string>
+  <string name="morphe_swap_save_and_queue_actions_title">সেভ এবং কিউ অ্যাকশনগুলির স্থান পরিবর্তন করুন</string>
+  <string name="morphe_swap_save_and_queue_actions_summary">কিউ বিকল্পের জন্য আলতো চাপুন, পরে দেখার জন্য সেভ করতে আলতো চেপে ধরে রাখুন</string>
+  <string name="morphe_queue_manager_check_failed_auth">লগইন করা হয়নি</string>
+  <string name="morphe_queue_manager_check_failed_playlist_id">প্লেলিস্ট আইডি নেই</string>
+  <string name="morphe_queue_manager_check_failed_queue">ক queue খালি</string>
+  <string name="morphe_queue_manager_check_failed_video_id">ভিডিও আইডি নেই</string>
+  <string name="morphe_queue_manager_check_failed_generic">ব্যর্থ: %s</string>
+  <string name="morphe_queue_manager_fetch_failed_add">queue-এ যোগ করতে ব্যর্থ</string>
+  <string name="morphe_queue_manager_fetch_failed_create">queue তৈরি করতে ব্যর্থ</string>
+  <string name="morphe_queue_manager_fetch_failed_remove">queue থেকে অপসারণ করতে ব্যর্থ</string>
+  <string name="morphe_queue_manager_fetch_failed_save">queue সংরক্ষণ করতে ব্যর্থ</string>
+  <string name="morphe_queue_manager_fetch_succeeded_add">queue-এ যোগ করা হয়েছে</string>
+  <string name="morphe_queue_manager_fetch_succeeded_create">queue তৈরি করা হয়েছে</string>
+  <string name="morphe_queue_manager_fetch_succeeded_remove">queue থেকে সরানো হয়েছে</string>
+  <string name="morphe_queue_manager_fetch_succeeded_save">queue %s-এ সংরক্ষণ করা হয়েছে</string>
+  <string name="morphe_queue_manager_add_to_queue">queue-এ যোগ করুন</string>
+  <string name="morphe_queue_manager_add_to_queue_and_open_queue">queue-এ যোগ করুন এবং খুলুন</string>
+  <string name="morphe_queue_manager_add_to_queue_and_play_video">queue-এ যোগ করুন এবং চালান</string>
+  <string name="morphe_queue_manager_add_to_queue_and_reload_video">ভিডিও যোগ করুন এবং রিফ্রেশ করুন</string>
+  <string name="morphe_queue_manager_remove_from_queue">queue থেকে সরান</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_open_queue">queue থেকে সরান এবং খুলুন</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_reload_video">queue থেকে সরান এবং ভিডিও রিফ্রেশ করুন</string>
+  <string name="morphe_queue_manager_open_queue">queue খুলুন</string>
+  <string name="morphe_queue_manager_save_queue">প্লেলিস্টে queue সংরক্ষণ করুন</string>
   <!-- interaction.livering.openChannelOfLiveAvatarPatch -->
   <string name="morphe_open_channel_of_live_avatar_title">লাইভ অবতার থেকে চ্যানেল খুলুন</string>
   <string name="morphe_open_channel_of_live_avatar_summary">চ্যানেলের অবতার ট্যাপ করার সময় লাইভ স্ট্রিম খুলতে বাধা দেয়।</string>
@@ -356,9 +384,15 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_disable_precise_seeking_gesture_summary">সীকবার টেনে তোলার সময় সক্রিয় হওয়া নির্ভুল সন্ধান মোড নিষ্ক্রিয় করে।</string>
   <!-- interaction.seekbar.livestreamDvrPatch -->
   <string name="morphe_livestream_dvr_title">লাইভস্ট্রিম ডিভিআর সক্রিয় করুন</string>
-  <string name="morphe_livestream_dvr_summary">সাধারণত সীমাবদ্ধ লাইভস্ট্রিমেও Seek করার অনুমতি দেয়</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_livestream_dvr_user_dialog_message">এটি সক্রিয় করলে \'Spoof ভিডিও স্ট্রিম\' সক্রিয় না থাকলে অপ্রত্যাশিত লাইভস্ট্রিম খোঁজার ঘটনা ঘটতে পারে।</string>
+  <string name="morphe_livestream_dvr_summary">"এটি সমস্ত লাইভস্ট্রিমে সিকিং করার অনুমতি দেয়, এমনকি সেইগুলিতেও যেগুলি সাধারণত এটিকে সীমাবদ্ধ করে
+
+নোট: যদি 'স্পুফ ভিডিও স্ট্রিম' সক্ষম করা না থাকে তবে এটি সক্ষম করলে লাইভস্ট্রিম সিকিং আচরণ অপ্রত্যাশিত হতে পারে"</string>
+  <string name="morphe_expand_livestream_dvr_duration_title">লাইভস্ট্রিম ডিভিআর সময়কাল বাড়ান</string>
+  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
+  <string name="morphe_expand_livestream_dvr_duration_summary">"আপনাকে লাইভ সম্প্রচারগুলি ৭ দিন পর্যন্ত পূর্বে রিওয়াইন্ড করতে দেয়
+
+নোট: যদি 'স্পুফ ভিডিও স্ট্রিম' সক্ষম করা না থাকে তবে এটি সক্ষম করলে লাইভস্ট্রিম সিকিং আচরণ অপ্রত্যাশিত হতে পারে"</string>
   <!-- interaction.seekbar.enableSlideToSeekPatch -->
   <string name="morphe_slide_to_seek_title">ভিডিওর নির্দিষ্ট অংশে যেতে টানুন সক্রিয় করুন</string>
   <string name="morphe_slide_to_seek_summary">ভিডিও প্লেয়ারে প্রেস এবং ধরে রাখলে 2x গতিতে খেলার পরিবর্তে স্লাইড করতে সন্ধান চালু করে।</string>
@@ -453,7 +487,7 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_hide_ask_button_title">\'More videos\' বোতামটি লুকান</string>
   <!-- 'Clip' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_clip_button_title">Playlist বোতামটি লুকান</string>
-  <string name="morphe_hide_clip_button_user_dialog_message">এই লুকানো কার্যকারিতা কিছু ব্যবহারকারীর অ্যাকাউন্টে কাজ না করতে পারে।</string>
+  <string name="morphe_hide_clip_button_summary">কিছু ব্যবহারকারীর অ্যাকাউন্টের জন্য এটি কাজ নাও করতে পারে</string>
   <!-- 'Shop' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_shop_button_title">শপ বোতামটি লুকান</string>
   <!-- 'Save' should be translated using the same localized wording YouTube displays for the button. -->
@@ -519,7 +553,7 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_show_settings_button_type_title">সেটিংস বোতাম অ্যাকশন</string>
   <string name="morphe_show_settings_button_type_summary">সক্ষম করা হলে Morphe সেটিংস খোলে, অথবা নিষ্ক্রিয় করা হলে YouTube সেটিংস খোলে</string>
   <string name="morphe_swap_create_with_notifications_button_title">বিজ্ঞপ্তি বোতাম দিয়ে তৈরি বোতামটিকে অদলবদল করুন।</string>
-  <string name="morphe_swap_create_with_notifications_button_user_dialog_message">যদি এই সেটিং পরিবর্তন করলে কোনো প্রভাব পাওয়া যায় না, তাহলে ইনকগ্নিটো মোডে বদলিয়ে দেখুন।</string>
+  <string name="morphe_swap_create_with_notifications_button_summary">যদি এই সেটিংস পরিবর্তন করার পরে কোনো প্রভাব না পরে, তবে ইনকগনিটো মোডে স্যুইচ করার চেষ্টা করুন</string>
   <string name="morphe_hide_navigation_button_labels_title">নেভিগেশন বোতাম লেবেল লুকান</string>
   <string name="morphe_hide_navigation_bar_title">নেভিগেশন বার লুকান</string>
   <string name="morphe_hide_navigation_bar_user_dialog_message">"এটি সম্পূর্ণভাবে নেভিগেশন বার গোপন করে, যার মধ্যে 'You' ট্যাবও অন্তর্ভুক্ত।
@@ -613,7 +647,6 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_ambient_mode_screen_summary">অ্যাম্বিয়েন্ট মোডের দৃশ্যমানতা এবং পাওয়ার সীমাবদ্ধতা পরিচালনা করুন</string>
   <string name="morphe_bypass_ambient_mode_restrictions_title">অ্যাম্বিয়েন্ট মোড সীমাবদ্ধতা বাইপাস করুন</string>
   <string name="morphe_bypass_ambient_mode_restrictions_summary">ব্যাটারি সেভার মোডে অ্যাম্বিয়েন্ট মোড সক্রিয় থাকতে দেয়</string>
-  <string name="morphe_bypass_ambient_mode_restrictions_user_dialog_message">এইটি সক্রিয় করলে ব্যাটারির জীবনকাল খারাপ হয়ে যেতে পারে।</string>
   <string name="morphe_disable_ambient_mode_title">অ্যাম্বিয়েন্ট মোড বন্ধ করুন</string>
   <string name="morphe_disable_fullscreen_ambient_mode_title">ফুলস্ক্রিনে অ্যাম্বিয়েন্ট মোডটি অক্ষম করুন</string>
   <!-- layout.hide.infocards.hideInfocardsPatch -->
@@ -678,11 +711,10 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_hide_shorts_navigation_bar_title">নেভিগেশন বার লুকান</string>
   <!-- layout.hide.endscreensuggestedvideo.hideEndScreenSuggestedVideoPatch -->
   <string name="morphe_hide_end_screen_suggested_video_title">শেষ স্ক্রীনে প্রস্তাবিত ভিডিও লুকানো হবে</string>
-  <string name="morphe_hide_end_screen_suggested_video_summary">ভিডিও শেষ হওয়ার পরে প্রদর্শিত প্রস্তাবিত ভিডিও ওভারলে লুকান।</string>
-  <string name="morphe_hide_end_screen_suggested_video_user_dialog_message">"এই সেটিং শুধুমাত্র 'অটোপ্লেয় পরবর্তী ভিডিও' বন্ধ হলে কাজ করে।
+  <string name="morphe_hide_end_screen_suggested_video_summary">"ভিডিও শেষ হওয়ার পরে যে প্রস্তাবিত ভিডিওর ওভারলে প্রদর্শিত হয় তা লুকায়
 
-ইউটিউবে পরিবর্তন করতে পারেন:
-সেটিংস → প্লেয়ব্যাক (অথবা অটোপ্লেয়) → অটোপ্লেয় পরবর্তী ভিডিও"</string>
+এই সেটিংসটি শুধুমাত্র তখনই কাজ করবে যদি অটোপ্লে বন্ধ করা হয়। আপনি এটি ইউটিউবে পরিবর্তন করতে পারেন:
+সেটিংস → প্লেব্যাক (অথবা অটোপ্লে) → পরবর্তী ভিডিও স্বয়ংক্রিয়ভাবে প্লে করুন"</string>
   <!-- layout.hide.relatedvideos.hideRelatedVideosPatch -->
   <string name="morphe_hide_player_related_videos_title">সম্পর্কিত ভিডিও লুকান</string>
   <!-- layout.hide.relatedvideooverlay.hideRelatedVideoOverlayPatch -->
@@ -803,6 +835,18 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_sb_general_uuid_invalid">ব্যক্তিগত ব্যবহারকারী আইডি অবশ্যই ৩০ অক্ষর লম্বা হতে হবে</string>
   <string name="morphe_sb_general_api_url">API URL পরিবর্তন করুন</string>
   <string name="morphe_sb_general_api_url_summary">এই ঠিকানা ব্যবহার করে SponsorBlock সার্ভারের সাথে যুক্ত হতে কল করে</string>
+  <string name="morphe_sb_channel_whitelist">চ্যানেল হোয়াইটলিস্ট</string>
+  <string name="morphe_sb_channel_whitelist_summary">হোয়াইটলিস্টেড চ্যানেলগুলির জন্য স্পন্সরব্লক নিষ্ক্রিয় করা হয়েছে</string>
+  <string name="morphe_sb_channel_whitelist_current_channel">বর্তমান চ্যানেল:</string>
+  <string name="morphe_sb_channel_whitelist_add">হোয়াইটলিস্টে যোগ করুন</string>
+  <string name="morphe_sb_channel_whitelist_remove">সরান</string>
+  <string name="morphe_sb_channel_whitelist_channels_header">হোয়াইটলিস্টেড চ্যানেল</string>
+  <string name="morphe_sb_channel_whitelist_empty">কোনো চ্যানেল হোয়াইটলিস্টেড করা হয়নি</string>
+  <string name="morphe_sb_channel_whitelist_channel_added">চ্যানেলটি হোয়াইটলিস্টে যোগ করা হয়েছে</string>
+  <string name="morphe_sb_channel_whitelist_channel_removed">চ্যানেলটি হোয়াইটলিস্ট থেকে সরানো হয়েছে</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel">হোয়াইটলিস্টেড চ্যানেলে বিজ্ঞপ্তি</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel_summary">হোয়াইটলিস্টেড চ্যানেলের জন্য SponsorBlock নিষ্ক্রিয় করা হলে একটি বিজ্ঞপ্তি দেখায়</string>
+  <string name="morphe_sb_channel_whitelisted_toast">এই চ্যানেলের জন্য SponsorBlock নিষ্ক্রিয় করা হয়েছে</string>
   <string name="morphe_sb_api_url_reset">API URL আবার সেট করুন</string>
   <string name="morphe_sb_api_url_invalid">API URL টি ভুল</string>
   <string name="morphe_sb_api_url_changed">API URL পরিবর্তন হয়েছে</string>
@@ -1042,9 +1086,7 @@ YouTube Doodles দেখানো কাস্টম হেডার প্র�
   <string name="morphe_shorts_autoplay_background_summary">ব্যাকগ্রাউন্ড প্লেব্যাকের সময় স্বয়ংক্রিয়ভাবে পরবর্তী Short-এ চলে যায়</string>
   <!-- layout.miniplayer.miniplayerPatch -->
   <string name="morphe_miniplayer_disable_resuming_title">মিনিপ্লেয়ারে আবার শুরু করা বন্ধ করুন</string>
-  <string name="morphe_miniplayer_disable_resuming_summary">অ্যাপ চালু হওয়ার সময় \'Continue watching\' মিনিপ্লেয়ার দেখা থেকে বিরত করে</string>
-  <string name="morphe_miniplayer_disable_resuming_user_dialog_message">"• 'Continue watching' একটি YouTube Premium বৈশিষ্ট্য
-• এই সেটিংস এই Premium বৈশিষ্ট্যটি চালু করতে বাধ্য করতে পারে না"</string>
+  <string name="morphe_miniplayer_disable_resuming_summary">\'কন্টিনিউ ওয়াচিং\' মিনিপ্লেয়ারকে নিষ্ক্রিয় করে, যা একটি ইউটিউব প্রিমিয়াম বৈশিষ্ট্য যা অ্যাপ চালু করার সময় প্রদর্শিত হয়</string>
   <string name="morphe_miniplayer_screen_title">মিনিপ্লেয়ার</string>
   <string name="morphe_miniplayer_screen_summary">সংক্ষেপিত ভিডিও প্লেয়ারের চেহারা এবং আচরণ কাস্টমাইজ করুন</string>
   <string name="morphe_miniplayer_type_title">মিনিপ্লেয়ার ধরণ</string>
@@ -1211,11 +1253,6 @@ DeArrow সম্পর্কে আরও জানতে এখানে ট�
 • কিছু ডিভাইস AVC জোর করে ব্যবহার করতে পারে না"</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
   <string name="morphe_force_avc_codec_not_available">এই বৈশিষ্ট্যটি ব্যবহার করার জন্য, \'Spoof video streams\'-কে Android VR বা Android Studio-তে সেট করুন</string>
-  <!-- interaction.seekbar.expandLivestreamDvrDurationPatch -->
-  <string name="morphe_expand_livestream_dvr_duration_title">লাইভস্ট্রিম ডিভিআর সময়কাল বাড়ান</string>
-  <string name="morphe_expand_livestream_dvr_duration_summary">7 দিন পর্যন্ত অতীতের লাইভ সম্প্রচার রিওয়াইন্ড করার অনুমতি দেয়</string>
-  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_expand_livestream_dvr_duration_user_dialog_message">যদি \'স্পুফ ভিডিও স্ট্রিম\' সক্রিয় করা না হয় তবে এই সেটিংসের কারণে অপ্রত্যাশিত আচরণ হতে পারে।</string>
   <!-- video.quality.advancedVideoQualityMenuPatch -->
   <string name="morphe_advanced_video_quality_menu_title">উন্নত ভিডিও গুণমান মেনু দেখান</string>
   <!-- video.quality.hidePremiumVideoQualityPatch -->

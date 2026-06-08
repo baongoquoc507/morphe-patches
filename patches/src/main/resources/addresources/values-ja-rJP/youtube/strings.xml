@@ -59,6 +59,9 @@ Second \"item\" text"</string>
   <string name="morphe_hide_feed_flyout_menu_title">フィードのフライアウト メニューのフィルタを有効化</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_title">フィードのフライアウト メニューのフィルタ</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_summary">非表示にするフライアウト メニューのメニュー名を改行区切りで入力してください</string>
+  <string name="morphe_hide_account_menu_title">ライブラリ / マイページの最下部メニューのフィルタを有効化</string>
+  <string name="morphe_hide_account_menu_filter_strings_title">ライブラリ / マイページの最下部メニューのフィルタ</string>
+  <string name="morphe_hide_account_menu_filter_strings_summary">非表示にする、ライブラリ / マイページの最下部メニューのメニュー名を改行区切りで入力してください</string>
   <string name="morphe_hide_album_cards_title">アルバムカードを非表示</string>
   <string name="morphe_hide_album_cards_summary">アーティストの概要欄の下のアルバムカードを非表示にします</string>
   <string name="morphe_hide_artist_cards_title">アーティスト カードを非表示</string>
@@ -111,9 +114,7 @@ Second \"item\" text"</string>
   <!-- https://logos.fandom.com/wiki/YouTube/Yoodles -->
   <string name="morphe_hide_youtube_doodles_title">YouTube Doodle を非表示</string>
   <string name="morphe_hide_youtube_doodles_summary">YouTube ロゴに表示される、季節やイベントに応じたアニメーションを非表示にします</string>
-  <string name="morphe_hide_youtube_doodles_user_dialog_message">"YouTube Doodle は、世界各地で年間数日表示されます。
-
-YouTube Doodle が表示されていると、カスタマイズしたヘッダーが表示されなくなる場合があります。"</string>
+  <string name="morphe_hide_youtube_doodles_user_dialog_message">YouTube Doodle が表示されていると、カスタマイズしたヘッダーが表示されなくなる場合があります。</string>
   <string name="morphe_hide_channel_bar_title">チャンネルバーを非表示</string>
   <string name="morphe_hide_channel_watermark_title">チャンネルの透かしを非表示</string>
   <string name="morphe_hide_crowdfunding_box_title">クラウドファンディング欄を非表示</string>
@@ -123,12 +124,12 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <!-- 'Join' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the video player for certain videos. -->
   <string name="morphe_hide_join_membership_button_title">「メンバーになる」ボタンを非表示</string>
-  <string name="morphe_hide_live_chat_donators_bar_title">チャット欄の投げ銭表示を無効化</string>
   <!-- 'Live chat replay' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears when in fullscreen for live streamed videos after opening live chat. -->
   <string name="morphe_hide_live_chat_replay_button_title">「チャットのリプレイ」ボタンを非表示</string>
   <string name="morphe_hide_live_chat_replay_button_summary">全画面表示モードでの「チャットのリプレイ」ボタンを非表示にします</string>
   <string name="morphe_hide_medical_panels_title">医療情報パネルを非表示</string>
+  <string name="morphe_hide_snackbar_title">スナックバー通知を非表示</string>
   <string name="morphe_hide_subscribers_community_guidelines_title">チャンネル登録者のガイドラインを非表示</string>
   <string name="morphe_hide_timed_reactions_title">Timed Reaction を非表示</string>
   <string name="morphe_hide_timed_reactions_summary">コメント欄やライブ配信のチャット欄で絵文字を使ってリアクションする機能 (ハート アイコン ボタン) を非表示にします</string>
@@ -188,10 +189,9 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_comments_screen_title">コメント</string>
   <string name="morphe_comments_screen_summary">コメント セクションに表示するコンポーネントを設定します</string>
   <string name="morphe_hide_comments_carousel_title">横スワイプ欄のフィルタを有効化</string>
-  <string name="morphe_hide_comments_carousel_user_dialog_message">"注意:
-• 横スワイプ欄の正確なタイトルを入力してください。(例:「質問する」「この動画をハイプする」「YouTube Music で聴く」など)
-• 横スワイプ欄を非表示にすると予期せぬ副作用が発生する可能性がある。
-• すべての横スワイプ欄を非表示にした場合、コメント セクションごと表示されなくなる。"</string>
+  <string name="morphe_hide_comments_carousel_summary">"• 横スワイプ欄の正確なタイトルを入力してください (例:「質問する」「この動画をハイプする」「YouTube Music で聴く」など)
+• 横スワイプ欄を非表示にすると予期せぬ副作用が発生する可能性がある
+• すべての横スワイプ欄を非表示にした場合、コメント セクションごと表示されなくなる"</string>
   <string name="morphe_hide_comments_carousel_filter_strings_title">横スワイプ欄のフィルタ</string>
   <string name="morphe_hide_comments_carousel_filter_strings_summary">非表示にするコメント セクションの横スワイプ欄のタイトルを改行区切りで入力してください</string>
   <string name="morphe_hide_comments_ai_chat_summary_title">AI による「チャットの要約」を非表示</string>
@@ -205,6 +205,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_hide_comments_create_a_short_button_title">「ショート動画を作成」ボタンを非表示</string>
   <string name="morphe_hide_comments_emoji_and_timestamp_buttons_title">絵文字ボタンとタイムスタンプ ボタンを非表示</string>
   <string name="morphe_hide_comments_info_button_title">情報ボタン (i アイコン) を非表示</string>
+  <string name="morphe_hide_comments_live_chat_donators_bar_title">チャット欄の投げ銭表示を無効化</string>
   <string name="morphe_hide_comments_preview_comment_title">コメントのプレビューを非表示</string>
   <string name="morphe_hide_comments_preview_comment_summary">コメント欄を開く前に動画の下に表示されるコメントのプレビューを非表示にします</string>
   <string name="morphe_hide_comments_thanks_button_title">Thanks ボタンを非表示</string>
@@ -218,13 +219,13 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_custom_filter_strings_summary">非表示にするコンポーネントの path builder string のリスト (改行区切り)</string>
   <string name="morphe_custom_filter_toast_invalid_syntax">無効なカスタム フィルタ: %s</string>
   <string name="morphe_hide_view_count_title">視聴回数を非表示</string>
-  <!-- Translations should match the language used in 'morphe_hide_upload_time_user_dialog_message'. -->
-  <string name="morphe_hide_view_count_user_dialog_message">"制限事項:
+  <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
+  <string name="morphe_hide_view_count_summary">"制限事項:
 • ショート欄、チャンネル ページ、検索結果では、引き続き視聴回数が表示される場合がある
 • この機能は Automotive レイアウトでは動作しない"</string>
   <string name="morphe_hide_upload_time_title">公開からの経過時間 / 予定時間を非表示</string>
-  <!-- Translations should match the language used in 'morphe_hide_view_count_user_dialog_message'. -->
-  <string name="morphe_hide_upload_time_user_dialog_message">"制限事項:
+  <!-- Translations should match the language used in 'morphe_hide_view_count_summary'. -->
+  <string name="morphe_hide_upload_time_summary">"制限事項:
 • ショート欄、チャンネル ページ、検索結果では、引き続き公開からの経過時間 / 予定時間が表示される場合がある
 • この機能は Automotive レイアウトでは動作しない"</string>
   <string name="morphe_hide_keyword_content_screen_title">キーワード フィルタ</string>
@@ -279,7 +280,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_copy_video_url_button_timestamp_summary">「動画の URL をコピー」ボタンのタップと長押しの動作を入れ替えます</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">「ご自身の責任」ダイアログを削除</string>
-  <string name="morphe_remove_viewer_discretion_dialog_user_dialog_message">この機能によって年齢制限が回避される訳ではありません。自動的に承認するだけです。</string>
+  <string name="morphe_remove_viewer_discretion_dialog_summary">この機能は、年齢制限を回避するものではありません。ダイアログの確認に自動的に同意するだけです</string>
   <!-- layout.hide.signintotv.disableSignInToTVPopupPatch -->
   <string name="morphe_disable_sign_in_to_tv_popup_title">「テレビでログイン」ポップアップを無効化</string>
   <!-- interaction.doubletap.disableDoubleTapActionsPatch -->
@@ -294,7 +295,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_external_downloader_action_button_title">オフライン ボタンの動作を上書き</string>
   <string name="morphe_external_downloader_action_button_summary">オフライン ボタンの呼び出し先を、「YouTube 内蔵のダウンロード機能」から「設定した外部ダウンローダー」に変更します</string>
   <string name="morphe_external_downloader_name_title">外部ダウンローダーのパッケージ名</string>
-  <string name="morphe_external_downloader_name_summary">インストール済みの外部ダウンローダー アプリのパッケージ名</string>
+  <string name="morphe_external_downloader_name_summary">インストール済みの外部ダウンロード アプリのパッケージ名</string>
   <string name="morphe_external_downloader_other_item_hint">パッケージ名を入力してください</string>
   <string name="morphe_external_downloader_other_item">その他</string>
   <string name="morphe_external_downloader_not_found_title">アプリがインストールされていません</string>
@@ -345,9 +346,36 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_dismiss_player_not_available_toast">動画 ID が利用できません。手動で動画を再度開いてください</string>
   <!-- interaction.savetowatchlater.saveToWatchLaterPatch -->
   <string name="morphe_save_to_watch_later_button_title">「後で見るに保存」ボタンを表示</string>
+  <string name="morphe_save_to_watch_later_button_summary">タップすると、動画を「後で見る」に保存します。長押しするとキュー オプションを表示します</string>
   <string name="morphe_save_to_watch_later_success_toast">動画を「後で見る」に保存しました</string>
   <string name="morphe_save_to_watch_later_already_exists_toast">この動画は既に「後で見る」に保存されています</string>
   <string name="morphe_save_to_watch_later_error_toast">この動画は「後で見る」に保存できません</string>
+  <string name="morphe_queue_restore_title">セッションをまたいでキューを保持</string>
+  <string name="morphe_queue_restore_summary">アプリを終了または再起動してもキューを保持します</string>
+  <string name="morphe_swap_save_and_queue_actions_title">「後で見るに保存」ボタンの動作を入れ替える</string>
+  <string name="morphe_swap_save_and_queue_actions_summary">タップするとキュー オプションを表示します。長押しすると、動画を「後で見る」に保存します。</string>
+  <string name="morphe_queue_manager_check_failed_auth">ログインしていません</string>
+  <string name="morphe_queue_manager_check_failed_playlist_id">プレイリスト ID がありません</string>
+  <string name="morphe_queue_manager_check_failed_queue">キューが空です</string>
+  <string name="morphe_queue_manager_check_failed_video_id">動画 ID がありません</string>
+  <string name="morphe_queue_manager_check_failed_generic">エラー: %s</string>
+  <string name="morphe_queue_manager_fetch_failed_add">キューへの追加に失敗しました</string>
+  <string name="morphe_queue_manager_fetch_failed_create">キューの作成に失敗しました</string>
+  <string name="morphe_queue_manager_fetch_failed_remove">キューからの削除に失敗しました</string>
+  <string name="morphe_queue_manager_fetch_failed_save">キューの保存に失敗しました</string>
+  <string name="morphe_queue_manager_fetch_succeeded_add">キューに追加しました</string>
+  <string name="morphe_queue_manager_fetch_succeeded_create">キューを作成しました</string>
+  <string name="morphe_queue_manager_fetch_succeeded_remove">キューから削除しました</string>
+  <string name="morphe_queue_manager_fetch_succeeded_save">キューを %s に保存しました</string>
+  <string name="morphe_queue_manager_add_to_queue">キューに追加</string>
+  <string name="morphe_queue_manager_add_to_queue_and_open_queue">キューに追加して開く</string>
+  <string name="morphe_queue_manager_add_to_queue_and_play_video">キューに追加して再生</string>
+  <string name="morphe_queue_manager_add_to_queue_and_reload_video">追加して動画を再読み込み</string>
+  <string name="morphe_queue_manager_remove_from_queue">キューから削除</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_open_queue">削除してキューを開く</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_reload_video">削除して動画を再読み込み</string>
+  <string name="morphe_queue_manager_open_queue">キューを開く</string>
+  <string name="morphe_queue_manager_save_queue">キューをプレイリストとして保存</string>
   <!-- interaction.livering.openChannelOfLiveAvatarPatch -->
   <string name="morphe_open_channel_of_live_avatar_title">ライブ配信中のチャンネル アイコンからチャンネルを開く</string>
   <string name="morphe_open_channel_of_live_avatar_summary">ライブ配信中のチャンネル アイコンをタップしたときにライブ配信ではなくチャンネル ページを開きます</string>
@@ -356,9 +384,15 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_disable_precise_seeking_gesture_summary">シークバーを上にスワイプすると有効になる「再生位置の細かい調整」モードを無効にします</string>
   <!-- interaction.seekbar.livestreamDvrPatch -->
   <string name="morphe_livestream_dvr_title">ライブ配信で DVR を強制的に有効化</string>
-  <string name="morphe_livestream_dvr_summary">本来はシーク機能が制限される場合も含め、すべてのライブ配信でシーク機能が利用可能になります</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_livestream_dvr_user_dialog_message">[動画ストリームを偽装] が有効になっていない場合、この機能を有効にするとライブ配信のシーク中に予期せぬ問題が発生する可能性があります。</string>
+  <string name="morphe_livestream_dvr_summary">"本来はシーク機能が制限される場合も含め、すべてのライブ配信でシーク機能が利用可能になります
+
+注意: [動画ストリームを偽装] がオフのときにこの機能をオンにすると、ライブ配信のシークが正常に動作しない場合があります"</string>
+  <string name="morphe_expand_livestream_dvr_duration_title">ライブ配信の DVR の制限を拡張</string>
+  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
+  <string name="morphe_expand_livestream_dvr_duration_summary">"ライブ放送を最大7日前の時点まで巻き戻すことができます。
+
+注意: [動画ストリームを偽装] がオフのときにこの機能をオンにすると、ライブ配信のシークが正常に動作しない場合があります"</string>
   <!-- interaction.seekbar.enableSlideToSeekPatch -->
   <string name="morphe_slide_to_seek_title">スライドによるシークを有効化</string>
   <string name="morphe_slide_to_seek_summary">動画プレーヤーの画面を長押ししたときに倍速再生ではなくスライドによるシークが有効になります。</string>
@@ -453,7 +487,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_hide_ask_button_title">「質問する」ボタンを非表示</string>
   <!-- 'Clip' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_clip_button_title">クリップボタンを非表示</string>
-  <string name="morphe_hide_clip_button_user_dialog_message">この非表示機能は、一部のユーザー アカウントでは正常に動作しない場合があります。</string>
+  <string name="morphe_hide_clip_button_summary">この機能は、一部のユーザー アカウントでは正常に動作しない場合があります</string>
   <!-- 'Shop' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_shop_button_title">購入ボタンを非表示</string>
   <!-- 'Save' should be translated using the same localized wording YouTube displays for the button. -->
@@ -519,7 +553,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_show_settings_button_type_title">設定ボタンの動作</string>
   <string name="morphe_show_settings_button_type_summary">オンの場合は Morphe の設定を、オフの場合は YouTube の設定を開きます</string>
   <string name="morphe_swap_create_with_notifications_button_title">作成ボタンと通知ボタンを入れ替える</string>
-  <string name="morphe_swap_create_with_notifications_button_user_dialog_message">この設定を変更しても効果がない場合は、シークレット モードへの切り替えをお試しください。</string>
+  <string name="morphe_swap_create_with_notifications_button_summary">この設定を変更しても反映されない場合は、シークレット モードへの切り替えをお試しください</string>
   <string name="morphe_hide_navigation_button_labels_title">ボタンをアイコンのみで表示</string>
   <string name="morphe_hide_navigation_bar_title">ナビゲーション バーを非表示</string>
   <string name="morphe_hide_navigation_bar_user_dialog_message">"この機能は、マイページタブを含むナビゲーション バー全体を完全に非表示にします。
@@ -614,7 +648,6 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_ambient_mode_screen_summary">アンビエント モードのオン / オフと省電力制限を制御します</string>
   <string name="morphe_bypass_ambient_mode_restrictions_title">アンビエント モードの制限を回避</string>
   <string name="morphe_bypass_ambient_mode_restrictions_summary">バッテリー セーバー (省電力モード) 中でもアンビエント モードを有効にします</string>
-  <string name="morphe_bypass_ambient_mode_restrictions_user_dialog_message">この機能を有効にすると、バッテリー消費が悪化する可能性があります。</string>
   <string name="morphe_disable_ambient_mode_title">アンビエント モードを無効化</string>
   <string name="morphe_disable_fullscreen_ambient_mode_title">全画面表示中のアンビエント モードを無効化</string>
   <!-- layout.hide.infocards.hideInfocardsPatch -->
@@ -630,7 +663,7 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <!-- layout.hide.shorts.hideShortsComponentsPatch -->
   <string name="morphe_shorts_player_screen_title">ショート プレーヤー</string>
   <string name="morphe_shorts_player_screen_summary">ショート プレーヤーに表示するコンポーネントを設定します</string>
-  <string name="morphe_hide_shorts_category_title">「ショート」を非表示</string>
+  <string name="morphe_hide_shorts_category_title">ショートを非表示</string>
   <string name="morphe_hide_shorts_channel_title">チャンネル ページで非表示</string>
   <!-- 'Home' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_hide_shorts_home_title">ホームフィードと関連動画で非表示</string>
@@ -679,11 +712,10 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_hide_shorts_navigation_bar_title">ナビゲーション バーを非表示</string>
   <!-- layout.hide.endscreensuggestedvideo.hideEndScreenSuggestedVideoPatch -->
   <string name="morphe_hide_end_screen_suggested_video_title">終了画面の「関連動画」を非表示</string>
-  <string name="morphe_hide_end_screen_suggested_video_summary">動画が終了した後に表示される、「関連動画」のオーバーレイを非表示にします</string>
-  <string name="morphe_hide_end_screen_suggested_video_user_dialog_message">"この設定は、[次の動画を自動再生] がオフの場合にのみ有効です。
+  <string name="morphe_hide_end_screen_suggested_video_summary">"動画が終了した後に表示される、「関連動画」のオーバーレイを非表示にします
 
-[次の動画を自動再生] は、YouTube の設定で変更できます:
-[設定] &gt; [再生] (または [自動再生]) &gt; [次の動画を自動再生]"</string>
+この設定は、[次の動画を自動再生] がオフの場合にのみ有効です。[次の動画を自動再生] は、YouTube の設定で変更できます:
+[設定] > [再生] (または [自動再生] ) > [次の動画を自動再生]"</string>
   <!-- layout.hide.relatedvideos.hideRelatedVideosPatch -->
   <string name="morphe_hide_player_related_videos_title">関連動画を非表示</string>
   <!-- layout.hide.relatedvideooverlay.hideRelatedVideoOverlayPatch -->
@@ -804,6 +836,18 @@ YouTube Doodle が表示されていると、カスタマイズしたヘッダ�
   <string name="morphe_sb_general_uuid_invalid">非公開ユーザー ID は最低 30 文字必要です</string>
   <string name="morphe_sb_general_api_url">API URL を変更</string>
   <string name="morphe_sb_general_api_url_summary">SponsorBlock がサーバーとの通信で使用するアドレス</string>
+  <string name="morphe_sb_channel_whitelist">チャンネル ホワイトリスト</string>
+  <string name="morphe_sb_channel_whitelist_summary">ホワイトリストに登録されているチャンネルでは SponsorBlock を無効にします</string>
+  <string name="morphe_sb_channel_whitelist_current_channel">現在のチャンネル:</string>
+  <string name="morphe_sb_channel_whitelist_add">ホワイトリストに追加</string>
+  <string name="morphe_sb_channel_whitelist_remove">解除</string>
+  <string name="morphe_sb_channel_whitelist_channels_header">ホワイトリストに登録中のチャンネル</string>
+  <string name="morphe_sb_channel_whitelist_empty">ホワイトリストに登録されているチャンネルはありません</string>
+  <string name="morphe_sb_channel_whitelist_channel_added">チャンネルをホワイトリストに追加しました</string>
+  <string name="morphe_sb_channel_whitelist_channel_removed">チャンネルをホワイトリストから削除しました</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel">ホワイトリストに登録中のチャンネルの通知</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel_summary">ホワイトリストへの登録によりチャンネルで SponsorBlock が無効になっているときに通知を表示します</string>
+  <string name="morphe_sb_channel_whitelisted_toast">このチャンネルでは SponsorBlock が無効になっています</string>
   <string name="morphe_sb_api_url_reset">API URL をリセットしました</string>
   <string name="morphe_sb_api_url_invalid">API URL が無効です</string>
   <string name="morphe_sb_api_url_changed">API URL を変更しました</string>
@@ -1044,9 +1088,7 @@ Automotive レイアウト
   <string name="morphe_shorts_autoplay_background_summary">バックグラウンドでのショート動画の再生方法を、一つの動画をくりかえし再生する「ループ再生」から、次々と動画を移動しながら再生する「自動再生」に変更します</string>
   <!-- layout.miniplayer.miniplayerPatch -->
   <string name="morphe_miniplayer_disable_resuming_title">ミニプレーヤーの再開を無効化</string>
-  <string name="morphe_miniplayer_disable_resuming_summary">アプリの起動にミニプレーヤーで動画を再開する「続きを見る」機能を無効にします</string>
-  <string name="morphe_miniplayer_disable_resuming_user_dialog_message">"•「続きを見る」機能は YouTube Premium の特典
-• この設定は Premium 特典を解放するものではない"</string>
+  <string name="morphe_miniplayer_disable_resuming_summary">アプリの起動にミニプレーヤーで動画を再開する、YouTube Premium 機能「続きを見る」を無効にします</string>
   <string name="morphe_miniplayer_screen_title">ミニプレーヤー</string>
   <string name="morphe_miniplayer_screen_summary">アプリ内に表示される小さな画面のプレーヤーの外観と動作をカスタマイズします</string>
   <string name="morphe_miniplayer_type_title">ミニプレーヤーの種類</string>
@@ -1211,11 +1253,6 @@ Automotive レイアウト
 • 一部のデバイスでは AVC を強制できない"</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
   <string name="morphe_force_avc_codec_not_available">この機能を使用するには、[動画ストリームを偽装] で Android VR または Android Studio を選択してください</string>
-  <!-- interaction.seekbar.expandLivestreamDvrDurationPatch -->
-  <string name="morphe_expand_livestream_dvr_duration_title">ライブ配信の DVR の制限を拡張</string>
-  <string name="morphe_expand_livestream_dvr_duration_summary">ライブ配信を最大 7 日前まで巻き戻し可能にします</string>
-  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_expand_livestream_dvr_duration_user_dialog_message">[動画ストリームを偽装] が有効になっていない場合、この機能は予期せぬ動作をする可能性があります。</string>
   <!-- video.quality.advancedVideoQualityMenuPatch -->
   <string name="morphe_advanced_video_quality_menu_title">画質の詳細設定メニューを表示</string>
   <!-- video.quality.hidePremiumVideoQualityPatch -->

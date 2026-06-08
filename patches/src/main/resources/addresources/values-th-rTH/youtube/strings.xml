@@ -59,6 +59,9 @@ Second \"item\" text"</string>
   <string name="morphe_hide_feed_flyout_menu_title">เปิดตัวกรองเมนูฟลายเอาท์ฟีด</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_title">ตัวกรองเมนูฟลายเอาท์ฟีด</string>
   <string name="morphe_hide_feed_flyout_menu_filter_strings_summary">ป้อนชื่อเมนู flyout เพื่อกรอง โดยคั่นด้วยบรรทัดใหม่</string>
+  <string name="morphe_hide_account_menu_title">เปิดใช้งานคลัง / ตัวกรองเมนูด้านล่างของคุณ</string>
+  <string name="morphe_hide_account_menu_filter_strings_title">เปิดใช้งานคลัง / ตัวกรองเมนูด้านล่างของคุณ</string>
+  <string name="morphe_hide_account_menu_filter_strings_summary">ป้อนชื่อเมนูคลัง / คุณด้านล่างที่คุณต้องการกรอง คั่นด้วยบรรทัดใหม่</string>
   <string name="morphe_hide_album_cards_title">ซ่อนการ์ดอัลบั้ม</string>
   <string name="morphe_hide_album_cards_summary">ซ่อนการ์ดอัลบั้มภายใต้คำอธิบายของศิลปิน</string>
   <string name="morphe_hide_artist_cards_title">ซ่อนบัตรศิลปิน</string>
@@ -111,9 +114,7 @@ Second \"item\" text"</string>
   <!-- https://logos.fandom.com/wiki/YouTube/Yoodles -->
   <string name="morphe_hide_youtube_doodles_title">ซ่อน Doodles ของ YouTube</string>
   <string name="morphe_hide_youtube_doodles_summary">ซ่อนภาพเคลื่อนไหวตามฤดูกาลและตามเหตุการณ์บนโลโก้ YouTube</string>
-  <string name="morphe_hide_youtube_doodles_user_dialog_message">"YouTube Doodles แสดงให้เห็นในช่วงไม่กี่วันของทุกปีในส่วนต่างๆ ของโลก
-
-การแสดง YouTube Doodles อาจป้องกันไม่ให้ส่วนหัวแบบกำหนดเองแสดงผล"</string>
+  <string name="morphe_hide_youtube_doodles_user_dialog_message">การแสดง Doodles ของ YouTube อาจทำให้เฮดเดอร์ที่กำหนดเองไม่แสดงผล</string>
   <string name="morphe_hide_channel_bar_title">ซ่อนแถบช่อง</string>
   <string name="morphe_hide_channel_watermark_title">ซ่อนลายน้ำของช่อง</string>
   <string name="morphe_hide_crowdfunding_box_title">ซ่อนกล่องระดมทุน</string>
@@ -123,12 +124,12 @@ Second \"item\" text"</string>
   <!-- 'Join' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the video player for certain videos. -->
   <string name="morphe_hide_join_membership_button_title">ซ่อนปุ่มเข้าร่วม</string>
-  <string name="morphe_hide_live_chat_donators_bar_title">ซ่อนแถบผู้สนับสนุนแชทสด</string>
   <!-- 'Live chat replay' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears when in fullscreen for live streamed videos after opening live chat. -->
   <string name="morphe_hide_live_chat_replay_button_title">ซ่อนปุ่ม \'เล่นซ้ำชาต์สด\'</string>
   <string name="morphe_hide_live_chat_replay_button_summary">ซ่อนปุ่มเล่นซ้ำแชทในโหมดเต็มหน้าจอ</string>
   <string name="morphe_hide_medical_panels_title">ซ่อนแผงทางการแพทย์</string>
+  <string name="morphe_hide_snackbar_title">ซ่อนสแน็กบาร์</string>
   <string name="morphe_hide_subscribers_community_guidelines_title">ซ่อนหลักเกณฑ์สำหรับผู้ติดตาม</string>
   <string name="morphe_hide_timed_reactions_title">ซ่อนปฏิกิริยาตามเวลา</string>
   <string name="morphe_hide_timed_reactions_summary">ซ่อนคุณสมบัติที่ช่วยให้ผู้ใช้แสดงความรู้สึกด้วยอิโมจิในส่วนความคิดเห็นและแชทสด</string>
@@ -188,9 +189,7 @@ Second \"item\" text"</string>
   <string name="morphe_comments_screen_title">ความคิดเห็น</string>
   <string name="morphe_comments_screen_summary">เลือกส่วนประกอบที่จะปรากฏในส่วนความคิดเห็น</string>
   <string name="morphe_hide_comments_carousel_title">เปิดใช้งานตัวกรองแคโรเซิลความคิดเห็น</string>
-  <string name="morphe_hide_comments_carousel_user_dialog_message">"หมายเหตุ:
-
-• ตรวจสอบให้แน่ใจว่าคุณป้อนชื่อรายการแคโรเซิลที่ถูกต้อง (เช่น ถาม เพิ่มความนิยมให้กับวิดีโอนี้ ฟังบน YouTube Music เป็นต้น)
+  <string name="morphe_hide_comments_carousel_summary">"• ตรวจสอบให้แน่ใจว่าคุณป้อนชื่อรายการแคโรเซิลที่ถูกต้อง (เช่น ถาม เพิ่มความนิยมให้กับวิดีโอนี้ ฟังบน YouTube Music เป็นต้น)
 • การซ่อนรายการแคโรเซิลอาจมีผลข้างเคียงที่ไม่คาดคิด
 • หากซ่อนรายการแคโรเซิลทั้งหมด ส่วนแสดงความคิดเห็นทั้งหมดจะถูกซ่อนไปด้วย"</string>
   <string name="morphe_hide_comments_carousel_filter_strings_title">ตัวกรองแคโรเซลความคิดเห็น</string>
@@ -206,6 +205,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_comments_create_a_short_button_title">ซ่อนปุ่ม \'สร้าง Shorts\'</string>
   <string name="morphe_hide_comments_emoji_and_timestamp_buttons_title">ซ่อนปุ่มอีโมจิและปุ่มการประทับเวลา</string>
   <string name="morphe_hide_comments_info_button_title">ซ่อนปุ่มข้อมูล</string>
+  <string name="morphe_hide_comments_live_chat_donators_bar_title">ซ่อนแถบผู้บริจาคแชทสด</string>
   <string name="morphe_hide_comments_preview_comment_title">ซ่อนความคิดเห็นตัวอย่าง</string>
   <string name="morphe_hide_comments_preview_comment_summary">ซ่อนตัวอย่างความคิดเห็นใต้คลิปวิดีโอ ก่อนที่จะเปิดส่วนความคิดเห็นทั้งหมด</string>
   <string name="morphe_hide_comments_thanks_button_title">ซ่อนปุ่มขอบคุณ</string>
@@ -219,13 +219,13 @@ Second \"item\" text"</string>
   <string name="morphe_custom_filter_strings_summary">รายการสตริงตัวสร้างเส้นทางส่วนประกอบที่จะกรอง โดยคั่นด้วยบรรทัดใหม่</string>
   <string name="morphe_custom_filter_toast_invalid_syntax">ตัวกรองแบบกำหนดเองไม่ถูกต้อง: %s</string>
   <string name="morphe_hide_view_count_title">ซ่อนจำนวนการดู</string>
-  <!-- Translations should match the language used in 'morphe_hide_upload_time_user_dialog_message'. -->
-  <string name="morphe_hide_view_count_user_dialog_message">"ข้อจำกัด:
+  <!-- Translations should match the language used in 'morphe_hide_upload_time_summary'. -->
+  <string name="morphe_hide_view_count_summary">"ข้อจำกัด:
 • ชั้นวาง Shorts, หน้าช่อง และผลการค้นหาอาจยังคงแสดงจำนวนการดู
 • ฟีเจอร์นี้ไม่สามารถใช้งานได้กับรูปแบบที่ใช้ในยานยนต์"</string>
   <string name="morphe_hide_upload_time_title">ซ่อนเวลาอัปโหลด</string>
-  <!-- Translations should match the language used in 'morphe_hide_view_count_user_dialog_message'. -->
-  <string name="morphe_hide_upload_time_user_dialog_message">"ข้อจำกัด:
+  <!-- Translations should match the language used in 'morphe_hide_view_count_summary'. -->
+  <string name="morphe_hide_upload_time_summary">"ข้อจำกัด:
 • แถบ Shorts, หน้าช่อง และผลการค้นหา อาจยังคงแสดงเวลาอัปโหลด
 • คุณสมบัตินี้ไม่ทำงานกับฟอร์มแฟกเตอร์ยานยนต์"</string>
   <string name="morphe_hide_keyword_content_screen_title">ตัวกรองคำหลัก</string>
@@ -280,7 +280,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_video_url_button_timestamp_summary">สลับการทำงานของการแตะและการแตะค้างของปุ่ม \'คัดลอก URL วิดีโอ\'</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">ลบกล่องโต้ตอบการพิจารณาของผู้ชม</string>
-  <string name="morphe_remove_viewer_discretion_dialog_user_dialog_message">สิ่งนี้ไม่ได้ข้ามข้อจำกัดอายุ มันแค่ยอมรับอายุโดยอัตโนมัติ</string>
+  <string name="morphe_remove_viewer_discretion_dialog_summary">ไม่ได้หลีกเลี่ยงข้อจำกัดอายุ เพียงแต่ยอมรับโดยอัตโนมัติ</string>
   <!-- layout.hide.signintotv.disableSignInToTVPopupPatch -->
   <string name="morphe_disable_sign_in_to_tv_popup_title">ปิดใช้งานป๊อปอัปเข้าสู่ระบบไปยังทีวี</string>
   <!-- interaction.doubletap.disableDoubleTapActionsPatch -->
@@ -346,9 +346,36 @@ Second \"item\" text"</string>
   <string name="morphe_dismiss_player_not_available_toast">ไม่สามารถใช้ Video ID ได้ โปรดรีโหลดวิดีโอด้วยตนเอง</string>
   <!-- interaction.savetowatchlater.saveToWatchLaterPatch -->
   <string name="morphe_save_to_watch_later_button_title">แสดงปุ่มบันทึกเพื่อดูภายหลัง</string>
+  <string name="morphe_save_to_watch_later_button_summary">แตะเพื่อบันทึกไว้ดูภายหลัง แตะค้างเพื่อดูตัวเลือกคิว</string>
   <string name="morphe_save_to_watch_later_success_toast">บันทึกวิดีโอลงในรายการดูภายหลังเรียบร้อยแล้ว</string>
   <string name="morphe_save_to_watch_later_already_exists_toast">วิดีโอนี้ถูกบันทึกในรายการดูภายหลังแล้ว</string>
   <string name="morphe_save_to_watch_later_error_toast">ไม่สามารถบันทึกวิดีโอนี้ลงในรายการดูภายหลังได้</string>
+  <string name="morphe_queue_restore_title">คงคิวไว้ระหว่างการใช้งาน</string>
+  <string name="morphe_queue_restore_summary">คิวจะถูกเก็บไว้หลังจากการปิดและเปิดแอปอีกครั้ง</string>
+  <string name="morphe_swap_save_and_queue_actions_title">สลับการดำเนินการบันทึกและคิว</string>
+  <string name="morphe_swap_save_and_queue_actions_summary">แตะเพื่อดูตัวเลือกคิว แตะค้างเพื่อบันทึกเพื่อดูในภายหลัง</string>
+  <string name="morphe_queue_manager_check_failed_auth">ยังไม่ได้เข้าสู่ระบบ</string>
+  <string name="morphe_queue_manager_check_failed_playlist_id">ไม่มี ID เพลย์ลิสต์</string>
+  <string name="morphe_queue_manager_check_failed_queue">คิวว่างเปล่า</string>
+  <string name="morphe_queue_manager_check_failed_video_id">ไม่มี ID วิดีโอ</string>
+  <string name="morphe_queue_manager_check_failed_generic">ล้มเหลว: %s</string>
+  <string name="morphe_queue_manager_fetch_failed_add">เพิ่มไปยังคิวไม่ได้</string>
+  <string name="morphe_queue_manager_fetch_failed_create">สร้างคิวไม่ได้</string>
+  <string name="morphe_queue_manager_fetch_failed_remove">ลบคิวไม่ได้</string>
+  <string name="morphe_queue_manager_fetch_failed_save">บันทึกคิวไม่ได้</string>
+  <string name="morphe_queue_manager_fetch_succeeded_add">เพิ่มไปยังคิวแล้ว</string>
+  <string name="morphe_queue_manager_fetch_succeeded_create">สร้างคิวแล้ว</string>
+  <string name="morphe_queue_manager_fetch_succeeded_remove">ลบออกจากคิวแล้ว</string>
+  <string name="morphe_queue_manager_fetch_succeeded_save">บันทึกคิวไปยัง %s</string>
+  <string name="morphe_queue_manager_add_to_queue">เพิ่มไปยังคิว</string>
+  <string name="morphe_queue_manager_add_to_queue_and_open_queue">เพิ่มไปยังคิวและเปิด</string>
+  <string name="morphe_queue_manager_add_to_queue_and_play_video">เพิ่มไปยังคิวและเล่น</string>
+  <string name="morphe_queue_manager_add_to_queue_and_reload_video">เพิ่มและรีโหลดวิดีโอ</string>
+  <string name="morphe_queue_manager_remove_from_queue">ลบออกจากคิว</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_open_queue">ลบและเปิดคิว</string>
+  <string name="morphe_queue_manager_remove_from_queue_and_reload_video">ลบและรีโหลดวิดีโอ</string>
+  <string name="morphe_queue_manager_open_queue">เปิดคิว</string>
+  <string name="morphe_queue_manager_save_queue">บันทึกคิวไปยังเพลย์ลิสต์</string>
   <!-- interaction.livering.openChannelOfLiveAvatarPatch -->
   <string name="morphe_open_channel_of_live_avatar_title">เปิดช่องจากอวาตาร์สด</string>
   <string name="morphe_open_channel_of_live_avatar_summary">ป้องกันไม่ให้การถ่ายทอดสดเปิดเมื่อแตะที่อวาตาร์ของช่อง</string>
@@ -357,9 +384,15 @@ Second \"item\" text"</string>
   <string name="morphe_disable_precise_seeking_gesture_summary">ปิดใช้งานโหมดการค้นหาที่แม่นยำซึ่งเปิดใช้งานเมื่อดึงแถบความคืบหน้า</string>
   <!-- interaction.seekbar.livestreamDvrPatch -->
   <string name="morphe_livestream_dvr_title">เปิดใช้งาน DVR สตรีมมิงสด</string>
-  <string name="morphe_livestream_dvr_summary">อนุญาตให้ค้นหาสตรีมสดทั้งหมด แม้ว่าโดยปกติจะจำกัด</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_livestream_dvr_user_dialog_message">การเปิดใช้งานนี้อาจทำให้เกิดพฤติกรรมการค้นหาสตรีมมิ่งสดที่ไม่คาดคิด หากไม่ได้เปิดใช้งาน \'Spoof video streams\'</string>
+  <string name="morphe_livestream_dvr_summary">"ช่วยให้สามารถเลื่อนดูไลฟ์สตรีมทั้งหมดได้ แม้แต่ไลฟ์สตรีมที่ปกติจำกัดการเลื่อนดูไว้
+
+หมายเหตุ: หากไม่ได้เปิดใช้งาน 'Spoof video streams' การเปิดใช้งานคุณสมบัตินี้อาจทำให้พฤติกรรมการเลื่อนดูไลฟ์สตรีมผิดปกติได้"</string>
+  <string name="morphe_expand_livestream_dvr_duration_title">ขยายระยะเวลาบันทึกวิดีโอไลฟ์สตรีม</string>
+  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
+  <string name="morphe_expand_livestream_dvr_duration_summary">"ช่วยให้คุณย้อนกลับการถ่ายทอดสดได้สูงสุด 7 วัน
+
+หมายเหตุ: หากไม่ได้เปิดใช้งาน 'Spoof video streams' การเปิดใช้งานคุณสมบัตินี้อาจทำให้พฤติกรรมการเลื่อนดูไลฟ์สตรีมผิดปกติได้"</string>
   <!-- interaction.seekbar.enableSlideToSeekPatch -->
   <string name="morphe_slide_to_seek_title">เปิดใช้งานเลื่อนเพื่อค้นหา</string>
   <string name="morphe_slide_to_seek_summary">เปิดใช้งานการปัดเพื่อค้นหาแทนการเล่นด้วยความเร็ว 2 เท่าเมื่อกดค้างที่เครื่องเล่นวิดีโอ</string>
@@ -454,7 +487,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_ask_button_title">ซ่อนปุ่ม Ask</string>
   <!-- 'Clip' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_clip_button_title">ซ่อนปุ่ม Clip</string>
-  <string name="morphe_hide_clip_button_user_dialog_message">การซ่อนฟังก์ชันนี้อาจไม่ทำงานสำหรับบัญชีผู้ใช้บางราย</string>
+  <string name="morphe_hide_clip_button_summary">คุณสมบัตินี้อาจใช้งานไม่ได้กับบางบัญชีผู้ใช้</string>
   <!-- 'Shop' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_shop_button_title">ซ่อนปุ่มร้านค้า</string>
   <!-- 'Save' should be translated using the same localized wording YouTube displays for the button. -->
@@ -520,7 +553,7 @@ Second \"item\" text"</string>
   <string name="morphe_show_settings_button_type_title">การดำเนินการปุ่มการตั้งค่า</string>
   <string name="morphe_show_settings_button_type_summary">ทำให้แถบสถานะทึบแสงอย่างสมบูรณ์</string>
   <string name="morphe_swap_create_with_notifications_button_title">สลับปุ่มสร้างกับปุ่มการแจ้งเตือน</string>
-  <string name="morphe_swap_create_with_notifications_button_user_dialog_message">ถ้าเปลี่ยนการตั้งค่านี้ยังไม่มีผล กรุณาลองสลับไปยังโหมดไม่แสดงตัวตน</string>
+  <string name="morphe_swap_create_with_notifications_button_summary">หากการเปลี่ยนแปลงการตั้งค่านี้ไม่มีผล ให้ลองสลับไปโหมดไม่ระบุตัวตน</string>
   <string name="morphe_hide_navigation_button_labels_title">ซ่อนป้ายกำกับปุ่มนำทาง</string>
   <string name="morphe_hide_navigation_bar_title">ซ่อนแถบนำทาง</string>
   <string name="morphe_hide_navigation_bar_user_dialog_message">"สิ่งนี้จะซ่อนแถบนำทางอย่างสมบูรณ์ รวมถึงแท็บ 'คุณ'
@@ -538,6 +571,7 @@ Second \"item\" text"</string>
 • บาร์สีดำอาจปรากฏขึ้นด้านบนของตัวเล่นวิดีโอ
 • บาร์นำทางระบบอาจเปลี่ยนเป็นโปร่งใส และไม่สามารถแสดงความคิดเห็นในวิดีโอได้"</string>
   <string name="morphe_disable_translucent_navigation_bar_light_title">ปิดใช้งานแถบนำทางแบบโปร่งแสงสีอ่อน</string>
+  <string name="morphe_disable_translucent_navigation_bar_light_summary">ทำให้แถบนำทางทึบแสงอย่างสมบูรณ์ในโหมดสว่าง</string>
   <string name="morphe_disable_translucent_navigation_bar_dark_title">ปิดใช้แถบโปร่งแสงสีเข้ม</string>
   <string name="morphe_disable_translucent_navigation_bar_dark_summary">ซ่อนส่วนท้ายเมนู \'แทร็กเสียง\'</string>
   <string name="morphe_toolbar_screen_title">แถบเครื่องมือ</string>
@@ -613,7 +647,6 @@ Second \"item\" text"</string>
   <string name="morphe_ambient_mode_screen_summary">จัดการการแสดงผลและข้อจำกัดด้านพลังงานของโหมดแอมเบี้ยนท์</string>
   <string name="morphe_bypass_ambient_mode_restrictions_title">เลี่ยงข้อจำกัดของโหมดแสงอาทิตย์</string>
   <string name="morphe_bypass_ambient_mode_restrictions_summary">อนุญาตให้โหมดแอมเบี้ยนท์ยังคงทำงานอยู่ในโหมดประหยัดพลังงาน</string>
-  <string name="morphe_bypass_ambient_mode_restrictions_user_dialog_message">การเปิดใช้งานนี้อาจทำให้แบตเตอรี่เสียเร็วขึ้น</string>
   <string name="morphe_disable_ambient_mode_title">ปิดการใช้งานโหมดพักผ่อน</string>
   <string name="morphe_disable_fullscreen_ambient_mode_title">ปิดใช้งานโหมดแวดล้อมในโหมดเต็มหน้าจอ</string>
   <!-- layout.hide.infocards.hideInfocardsPatch -->
@@ -678,11 +711,10 @@ Second \"item\" text"</string>
   <string name="morphe_hide_shorts_navigation_bar_title">ซ่อนแถบนำทาง</string>
   <!-- layout.hide.endscreensuggestedvideo.hideEndScreenSuggestedVideoPatch -->
   <string name="morphe_hide_end_screen_suggested_video_title">ซ่อนวิดีโอแนะนำในหน้าจอสิ้นสุด</string>
-  <string name="morphe_hide_end_screen_suggested_video_summary">ซ่อนภาพซ้อนวิดีโอที่แนะนำที่ปรากฏขึ้นหลังจากวิดีโอจบ</string>
-  <string name="morphe_hide_end_screen_suggested_video_user_dialog_message">"การตั้งค่านี้จะทำงานเฉพาะเมื่อ 'เล่นวิดีโอถัดไปอัตโนมัติ' ถูกปิด
+  <string name="morphe_hide_end_screen_suggested_video_summary">"ซ่อนภาพซ้อนทับวิดีโอแนะนำที่ปรากฏขึ้นหลังจากวิดีโอสิ้นสุดลง
 
-คุณสามารถเปลี่ยนได้ใน YouTube:
-ตั้งค่า → การเล่น (หรือเล่นอัตโนมัติ) → เล่นวิดีโอถัดไปอัตโนมัติ"</string>
+การตั้งค่านี้จะใช้งานได้เฉพาะเมื่อปิดautoplay ไว้ คุณสามารถเปลี่ยนได้ใน YouTube:
+การตั้งค่า → การเล่น (หรือ Autoplay) → เล่นวิดีโอถัดไปโดยอัตโนมัติ"</string>
   <!-- layout.hide.relatedvideos.hideRelatedVideosPatch -->
   <string name="morphe_hide_player_related_videos_title">ซ่อนวิดีโอที่เกี่ยวข้อง</string>
   <!-- layout.hide.relatedvideooverlay.hideRelatedVideoOverlayPatch -->
@@ -803,6 +835,18 @@ Second \"item\" text"</string>
   <string name="morphe_sb_general_uuid_invalid">รหัสผู้ใช้ส่วนตัวต้องมีความยาวอย่างน้อย 30 อักขระ</string>
   <string name="morphe_sb_general_api_url">เปลี่ยน URL ของ API</string>
   <string name="morphe_sb_general_api_url_summary">ที่อยู่ที่ SponsorBlock ใช้ในการโทรหาเซิร์ฟเวอร์</string>
+  <string name="morphe_sb_channel_whitelist">รายการช่องที่อนุญาต</string>
+  <string name="morphe_sb_channel_whitelist_summary">SponsorBlock ถูกปิดใช้งานสำหรับช่องที่อนุญาตแล้ว</string>
+  <string name="morphe_sb_channel_whitelist_current_channel">ช่องปัจจุบัน:</string>
+  <string name="morphe_sb_channel_whitelist_add">เพิ่มลงในรายการที่อนุญาต</string>
+  <string name="morphe_sb_channel_whitelist_remove">นำออก</string>
+  <string name="morphe_sb_channel_whitelist_channels_header">ช่องที่อนุญาต</string>
+  <string name="morphe_sb_channel_whitelist_empty">ยังไม่มีช่องใดถูกอนุญาต</string>
+  <string name="morphe_sb_channel_whitelist_channel_added">ช่องถูกเพิ่มลงในรายการที่อนุญาตแล้ว</string>
+  <string name="morphe_sb_channel_whitelist_channel_removed">ช่องถูกนำออกจากรายการที่อนุญาตแล้ว</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel">แจ้งเตือนเมื่อมีช่องในรายการที่อนุญาต</string>
+  <string name="morphe_sb_toast_on_whitelisted_channel_summary">แสดงการแจ้งเตือนเมื่อ SponsorBlock ถูกปิดใช้งานสำหรับช่องในรายการที่อนุญาต</string>
+  <string name="morphe_sb_channel_whitelisted_toast">SponsorBlock ถูกปิดใช้งานสำหรับช่องนี้</string>
   <string name="morphe_sb_api_url_reset">API URL เปลื่ยนเป็นค่าเริ่มต้นแล้ว</string>
   <string name="morphe_sb_api_url_invalid">API URL ไม่ถูกต้อง</string>
   <string name="morphe_sb_api_url_changed">API URL ถูกเปลื่ยนแล้ว</string>
@@ -1040,9 +1084,7 @@ User id ของคุณเหมือนกับรหัสผ่าน �
   <string name="morphe_shorts_autoplay_background_summary">เล่น Shorts ถัดไปโดยอัตโนมัติระหว่างการเล่นในเบื้องหลัง</string>
   <!-- layout.miniplayer.miniplayerPatch -->
   <string name="morphe_miniplayer_disable_resuming_title">ปิดใช้งานการกลับมาเล่นต่อของมินิเพลเยอร์</string>
-  <string name="morphe_miniplayer_disable_resuming_summary">ป้องกันไม่ให้ \'Continue watching\' miniplayer ปรากฏขึ้นเมื่อเริ่มแอป</string>
-  <string name="morphe_miniplayer_disable_resuming_user_dialog_message">"• \"Continue watching\" เป็นคุณสมบัติของ YouTube Premium
-• การตั้งค่านี้ไม่สามารถบังคับเปิดใช้งานคุณสมบัติ Premium นี้ได้"</string>
+  <string name="morphe_miniplayer_disable_resuming_summary">ปิดใช้งานเครื่องเล่นขนาดเล็ก \'ดูต่อ\' ซึ่งเป็นคุณสมบัติพิเศษสำหรับ YouTube Premium ที่ปรากฏขึ้นเมื่อเริ่มต้นแอป</string>
   <string name="morphe_miniplayer_screen_title">มินิเพลเยอร์</string>
   <string name="morphe_miniplayer_screen_summary">ปรับแต่งรูปลักษณ์และพฤติกรรมของเครื่องเล่นวิดีโอขนาดเล็ก</string>
   <string name="morphe_miniplayer_type_title">ประเภทของเครื่องเล่นย่อขนาด</string>
@@ -1209,11 +1251,6 @@ User id ของคุณเหมือนกับรหัสผ่าน �
 • อุปกรณ์บางรุ่นไม่สามารถบังคับใช้ AVC ได้"</string>
   <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
   <string name="morphe_force_avc_codec_not_available">หากต้องการใช้คุณสมบัตินี้ ให้ตั้งค่า \'Spoof video streams\' เป็น Android VR หรือ Android Studio</string>
-  <!-- interaction.seekbar.expandLivestreamDvrDurationPatch -->
-  <string name="morphe_expand_livestream_dvr_duration_title">ขยายระยะเวลาบันทึกวิดีโอไลฟ์สตรีม</string>
-  <string name="morphe_expand_livestream_dvr_duration_summary">ช่วยให้คุณย้อนกลับการถ่ายทอดสดได้สูงสุด 7 วัน</string>
-  <!-- 'Spoof video streams' should be the same translation used for 'morphe_spoof_video_streams_screen_title'. -->
-  <string name="morphe_expand_livestream_dvr_duration_user_dialog_message">การตั้งค่านี้อาจทำให้เกิดพฤติกรรมที่ไม่คาดคิด หากไม่ได้เปิดใช้งาน \'Spoof video streams\'</string>
   <!-- video.quality.advancedVideoQualityMenuPatch -->
   <string name="morphe_advanced_video_quality_menu_title">แสดงเมนูคุณภาพวิดีโอขั้นสูง</string>
   <!-- video.quality.hidePremiumVideoQualityPatch -->
