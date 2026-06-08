@@ -271,13 +271,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">ซ่อนโฆษณาวิดีโอ</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">คัดลอก URL ไปยังคลิปบอร์ด</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">คัดลอก URL พร้อมเวลาไปยังคลิปบอร์ด</string>
-  <string name="morphe_copy_video_url_button_title">แสดงปุ่มคัดลอก URL วิดีโอ</string>
-  <string name="morphe_copy_video_url_button_summary">แตะเพื่อคัดลอก URL วิดีโอ แตะค้างไว้เพื่อคัดลอกพร้อมการประทับเวลา</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">คัดลอกไทม์สแตมป์โดยค่าเริ่มต้น</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">สลับการทำงานของการแตะและการแตะค้างของปุ่ม \'คัดลอก URL วิดีโอ\'</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">คัดลอกลิงก์ไปยังคลิปบอร์ด</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">คัดลอกลิงก์ที่มีช่วงเวลาไปยังคลิปบอร์ด</string>
+  <string name="morphe_copy_video_link_button_title">แสดงปุ่มคัดลอก URL วิดีโอ</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">คัดลอกไทม์สแตมป์โดยค่าเริ่มต้น</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">ลบกล่องโต้ตอบการพิจารณาของผู้ชม</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">ไม่ได้หลีกเลี่ยงข้อจำกัดอายุ เพียงแต่ยอมรับโดยอัตโนมัติ</string>
@@ -1191,9 +1189,7 @@ User id ของคุณเหมือนกับรหัสผ่าน �
   <string name="morphe_disable_notification_media_seekbar_summary">ป้องกันการลากแถบเลื่อนบนหน้าจอล็อคและแผงการแจ้งเตือน</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">หากคุณเพิ่งเปลี่ยนรายละเอียดการเข้าสู่ระบบบัญชีของคุณ ให้ถอนการติดตั้งและติดตั้ง MicroG ใหม่อีกครั้ง</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">เลี่ยงการเปลี่ยนเส้นทาง URL</string>
-  <string name="morphe_bypass_url_redirects_summary">เปิด URL เดิมโดยตรง ข้ามลิงก์ติดตาม (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">เปิดลิงก์ในเบราว์เซอร์</string>
   <string name="morphe_external_browser_summary">เปิดลิงก์ในเบราว์เซอร์ภายนอกแทนเบราว์เซอร์ในแอป</string>

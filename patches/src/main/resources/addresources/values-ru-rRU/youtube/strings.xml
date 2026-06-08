@@ -271,13 +271,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Скрыть видеорекламу</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL-адрес скопирован</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL-адрес с меткой времени скопирован в буфер обмена</string>
-  <string name="morphe_copy_video_url_button_title">Показать кнопку копировать URL видео</string>
-  <string name="morphe_copy_video_url_button_summary">Нажмите, чтобы скопировать URL видео, нажмите и удерживайте, чтобы скопировать с меткой времени</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Копировать временную метку по умолчанию</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Изменяет местами нажатие и нажатие с удержанием для кнопки «Копировать URL видео»</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Ссылка скопирована в буфер обмена</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Ссылка с отметкой времени скопирована в буфер обмена</string>
+  <string name="morphe_copy_video_link_button_title">Показать кнопку копирования ссылки на видео</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Копировать временную метку по умолчанию</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Скрыть диалог о нежелательном контенте</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Данная опция не обходит возрастное ограничение. Она только принимает возрастное ограничение автоматически</string>
@@ -1197,9 +1195,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Запрещает перетаскивание полосы прогресса на заблокированном экране и панели уведомлений</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Если Вы недавно изменили данные для входа в свою учетную запись, удалите и переустановите MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Обход перенаправлений URL-адресов</string>
-  <string name="morphe_bypass_url_redirects_summary">Открывает исходный URL напрямую, обходя отслеживающую ссылку (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Открывать ссылки в браузере</string>
   <string name="morphe_external_browser_summary">Открывает ссылки во внешнем браузере, а не во встроенном браузере</string>

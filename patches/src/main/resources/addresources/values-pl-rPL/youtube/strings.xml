@@ -271,13 +271,11 @@ Ograniczenia:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Ukryj reklamy w filmach</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">Skopiowano link do schowka</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">Skopiowano link z czasem do schowka</string>
-  <string name="morphe_copy_video_url_button_title">Pokaż przycisk \"Kopiuj link do filmu\"</string>
-  <string name="morphe_copy_video_url_button_summary">Dotknij, aby skopiować adres filmu. Przytrzymaj, aby skopiować z czasem</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Kopiuj domyślnie z czasem</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Odwraca działanie dotknięcia i przytrzymania dla przycisku \"Kopiuj link do filmu\"</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Link skopiowany do schowka</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Link z sygnaturą czasową skopiowany do schowka</string>
+  <string name="morphe_copy_video_link_button_title">Pokaż przycisk \"Kopiuj link do filmu\"</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Kopiuj domyślnie z czasem</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Usuń komunikat z ostrzeżeniem dla widzów</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Nie pomija to ograniczeń wiekowych, lecz akceptuje je automatycznie</string>
@@ -1193,9 +1191,7 @@ Dotknij tutaj, aby dowiedzieć się więcej o DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Zapobiega przeciąganiu paska postępu na ekranie blokady i w panelu powiadomień</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Wystąpił błąd logowania, jeśli Twoje hasło zostało zmienione, spróbuj przeinstalować MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Omiń przekierowania linków</string>
-  <string name="morphe_bypass_url_redirects_summary">Otwiera oryginalny adres URL bezpośrednio, pomijając link śledzący (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Otwieraj linki w przeglądarce</string>
   <string name="morphe_external_browser_summary">Otwiera linki w zewnętrznej przeglądarce zamiast we wbudowanej</string>

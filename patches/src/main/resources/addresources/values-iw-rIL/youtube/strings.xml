@@ -270,13 +270,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">הסתר מודעות סרטון</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">כתובת URL הועתקה אל הלוח</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">כתובת URL עם חותמת זמן הועתקה ללוח הגזירים</string>
-  <string name="morphe_copy_video_url_button_title">הצג לחצן העתקת כתובת URL של סרטון</string>
-  <string name="morphe_copy_video_url_button_summary">הקש כדי להעתיק את כתובת ה-URL של הסרטון, הקש והחזק כדי להעתיק עם חותמת זמן</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">העתק חותמת זמן כברירת מחדל</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">הופך את הפעולות של הקשה והחזקה על \'העתק כתובת URL של סרטון\'</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">קישור הועתק ללוח הגזירים</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">קישור עם חותמת זמן הועתק ללוח הגזירים</string>
+  <string name="morphe_copy_video_link_button_title">הצג לחצן העתקת קישור לסרטון</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">העתק חותמת זמן כברירת מחדל</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">הסר דו-שיח שיקול דעת הצופים</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">זה לא עוקף את מגבלת הגיל. זה רק מסכים לזה באופן אוטומטי</string>
@@ -1191,9 +1189,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">מונע גרירת סרגל החיפוש במסך הנעילה ובפאנל ההתראות</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">אם פרטי הכניסה לחשבונך השתנו לאחרונה, אז יש להסיר ולהתקין מחדש את MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">עקוף הפניות מחדש של URL</string>
-  <string name="morphe_bypass_url_redirects_summary">פותח את כתובת ה-URL המקורית ישירות, תוך עקיפת קישור המעקב (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">פתח קישורים בדפדפן</string>
   <string name="morphe_external_browser_summary">פותח קישורים בדפדפן חיצוני במקום בדפדפן המובנה</string>

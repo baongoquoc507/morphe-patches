@@ -271,13 +271,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">छुपाएं वीडियो विज्ञापन</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL कॉपी किया गया है क्लिपबोर्ड में</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">टाइमस्टैम्प के साथ URL क्लिपबोर्ड में कॉपी किया गया</string>
-  <string name="morphe_copy_video_url_button_title">वीडियो URL कॉपी बटन दिखाएं</string>
-  <string name="morphe_copy_video_url_button_summary">वीडियो URL कॉपी करने के लिए टैप करें, टाइमस्टैम्प के साथ कॉपी करने के लिए टैप और होल्ड करें</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">डिफ़ॉल्ट रूप से टाइमस्टैम्प कॉपी करें</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">\'वीडियो URL कॉपी करें\' बटन के टैप और टैप-एंड-होल्ड एक्शन को उलट देता है</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">लिंक क्लिपबोर्ड में कॉपी किया गया</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">टाइमस्टैम्प के साथ लिंक क्लिपबोर्ड में कॉपी किया गया</string>
+  <string name="morphe_copy_video_link_button_title">वीडियो URL कॉपी बटन दिखाएँ</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">डिफ़ॉल्ट रूप से टाइमस्टैम्प कॉपी करें</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">दर्शकों के लिए सावधानता डायलॉग हटाएं</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">यह उम्र प्रतिबंध को दरकिनार नहीं करता है। यह इसे स्वचालित रूप से स्वीकार करता है।</string>
@@ -1190,9 +1188,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">लॉक स्क्रीन और अधिसूचना पैनल पर सीकबार को खींचने से रोकता है</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">यदि आपने हाल ही में अपना खाता लॉगिन विवरण बदल दिया है, तो MicroG को अनइंस्टॉल और फिर से इंस्टॉल करें।</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL रीडायरेक्ट को बायपास करें</string>
-  <string name="morphe_bypass_url_redirects_summary">मूल URL को सीधे खोलता है, ट्रैकिंग लिंक (youtube.com/redirect) को बायपास करता है</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">लिंक को ब्राउज़र में खोलें</string>
   <string name="morphe_external_browser_summary">लिंक को इन-ऐप ब्राउज़र के बजाय बाहरी ब्राउज़र में खोलता है</string>

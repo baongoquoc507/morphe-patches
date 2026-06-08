@@ -271,13 +271,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">動画広告を非表示</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL をクリップボードにコピーしました</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">タイムスタンプ付き URL をクリップボードにコピーしました</string>
-  <string name="morphe_copy_video_url_button_title">「動画の URL をコピー」ボタンを表示</string>
-  <string name="morphe_copy_video_url_button_summary">タップすると動画の URL を、長押しするとタイムスタンプ付きの URL をそれぞれコピーします</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">タップ時にタイムスタンプを付けてコピー</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">「動画の URL をコピー」ボタンのタップと長押しの動作を入れ替えます</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">リンクをクリップボードにコピーしました</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">タイムスタンプ付きリンクをクリップボードにコピーしました</string>
+  <string name="morphe_copy_video_link_button_title">「動画の URL をコピー」ボタンを表示</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">タップ時にタイムスタンプを付けてコピー</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">「ご自身の責任」ダイアログを削除</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">この機能は、年齢制限を回避するものではありません。ダイアログの確認に自動的に同意するだけです</string>
@@ -1193,9 +1191,7 @@ Automotive レイアウト
   <string name="morphe_disable_notification_media_seekbar_summary">通知パネルとロック画面に表示されるプレーヤーのシークバーでのシーク操作を無効にします</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">最近アカウントのログイン情報を変更した場合は、MicroG をアンインストールして再インストールしてください。</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL リダイレクトを回避</string>
-  <string name="morphe_bypass_url_redirects_summary">追跡リンク (youtube.com/redirect) を回避してリンク先の URL を直接開きます</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">リンクをブラウザで開く</string>
   <string name="morphe_external_browser_summary">アプリ内ブラウザではなく外部ブラウザでリンクを開きます</string>

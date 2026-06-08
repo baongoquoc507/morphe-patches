@@ -271,13 +271,11 @@ Obmedzenia:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Skryť videoreklamy</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL skopírované do schránky</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL s časovou pečiatkou skopírované do schránky</string>
-  <string name="morphe_copy_video_url_button_title">Zobraziť tlačidlo Kopírovať URL videa</string>
-  <string name="morphe_copy_video_url_button_summary">Ťuknite na skopírovanie URL videa, ťuknite a podržte na skopírovanie s časovou známkou</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Kopíruje časovú pečiatku predvolene</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Otočí akcie ťuknutia a podržania tlačidla „Kopírovať URL adresu videa“</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Odkaz skopírovaný do schránky</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Odkaz s časovou pečiatkou skopírovaný do schránky</string>
+  <string name="morphe_copy_video_link_button_title">Zobraziť tlačidlo \'Skopírovať odkaz na video\'</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Kopíruje časovú pečiatku predvolene</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Odstrániť dialógové okno s upozornením diváka</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Týmto sa neobchádza overenie veku. Jednoducho ho automaticky akceptuje</string>
@@ -1194,9 +1192,7 @@ Klepnutím sem sa dozviete viac o DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Zabráni ťahaniu časovej osy na obrazovke uzamknutia a v paneloch upozornení</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Ak ste nedávno zmenili svoje prihlasovacie údaje k účtu, odinštalujte a znovu nainštalujte microG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Obísť presmerovania URL</string>
-  <string name="morphe_bypass_url_redirects_summary">Otvára pôvodnú URL adresu priamo a obchádza sledovací odkaz (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Otvárať odkazy v prehliadači</string>
   <string name="morphe_external_browser_summary">Otvára odkazy v externom prehliadači namiesto prehliadača v aplikácii</string>

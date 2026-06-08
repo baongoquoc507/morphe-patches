@@ -271,13 +271,11 @@ Promene uključuju:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Сакриј видео огласе</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">Линк је копиран у привремену меморију</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">Линк са временском ознаком је копиран у припреми</string>
-  <string name="morphe_copy_video_url_button_title">Прикажи дугме ‘Копирај URL видеа’</string>
-  <string name="morphe_copy_video_url_button_summary">Додирните да бисте копирали URL видеа, додирните и задржите да бисте копирали са временском ознаком</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Копира временску ознаку подразумевано</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Мења акције додира и дугог притиска дугмета „Копирај УРЛ видеа“</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Линк копиран у привремену меморију</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Линк са временском ознаком копиран у привремену меморију</string>
+  <string name="morphe_copy_video_link_button_title">Прикажи дугме за копирање линка видеа</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Копира временску ознаку подразумевано</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Уклони дијалог о дискрецији гледаоца</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Ово не заобилази старосно ограничење. Само га аутоматски прихвата</string>
@@ -1192,9 +1190,7 @@ Vaš korisnički ID je kao lozinka i nikada ga ne treba deliti."</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Спречава превлачење траке за премотавање на екрану за закључавање и на контролној табли</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Ако сте недавно променили податке за пријаву на налог, деинсталирајте и поново инсталирајте MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Заобиђи URL преусмеравања</string>
-  <string name="morphe_bypass_url_redirects_summary">Отвара оригинални УРЛ директно, заobilazeći пратећи линк (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Отвори линкове у прегледачу</string>
   <string name="morphe_external_browser_summary">Отвара линкове у спољашњем прегледачу уместо у прегледачу апликације</string>

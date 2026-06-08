@@ -271,13 +271,11 @@ Limitări:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Ascunde reclamele video</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL copiat în clipboard</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">Adresa URL cu marcaj de timp a fost copiată în clipboard</string>
-  <string name="morphe_copy_video_url_button_title">Afișează butonul Copiere URL video</string>
-  <string name="morphe_copy_video_url_button_summary">Atingeți pentru a copia URL-ul video, atingeți și mențineți apăsat pentru a copia cu marcaj temporal</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Copiază timestamp-ul implicit</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Inversează acțiunile de atingere și atingere lungă ale butonului „Copiere URL video”</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Link copiat în clipboard</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Link cu marcaj temporal copiat în clipboard</string>
+  <string name="morphe_copy_video_link_button_title">Afișare buton copie URL</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Copiază timestamp-ul implicit</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Eliminați dialogul discreționar al vizualizatorului</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Aceasta nu ocolește restricția de vârstă. O acceptă automat</string>
@@ -1194,9 +1192,7 @@ Atingeți aici pentru a afla mai multe despre DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Împiedică tragerea barei de căutare pe ecranul de blocare și panoul de notificări</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Dacă ți-ai schimbat recent detaliile de conectare la cont, dezinstalează și reinstalează MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Ignoră redirecționările adreselor URL</string>
-  <string name="morphe_bypass_url_redirects_summary">Deschide direct adresa URL originală, ocolind linkul de urmărire (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Deschide link-uri în browser</string>
   <string name="morphe_external_browser_summary">Deschide linkurile într-un browser extern în loc de browserul din aplicație</string>

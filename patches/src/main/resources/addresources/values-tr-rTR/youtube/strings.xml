@@ -271,13 +271,11 @@ Sınırlamalar
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Video reklamlarını gizle</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL panoya kopyalandı</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">Zaman damgalı URL panoya kopyalandı</string>
-  <string name="morphe_copy_video_url_button_title">Video URL\'sini kopyala düğmesini göster</string>
-  <string name="morphe_copy_video_url_button_summary">Video URL\'sini kopyalamak için dokunun, zaman damgasıyla kopyalamak için dokunup basılı tutun</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Varsayılan olarak zaman damgasını kopyala</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">\"Video URL\'sini kopyala\" düğmesinin dokunma ve basılı tutma eylemlerini tersine çevirir</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Bağlantı panoya kopyalandı</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Zaman damgasıyla birlikte bağlantı panoya kopyalandı</string>
+  <string name="morphe_copy_video_link_button_title">Video URL\'sini kopyala düğmesini göster</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Varsayılan olarak zaman damgasını kopyala</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">İzleyici takdiri iletişim kutusunu kaldır</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Bu, yaş kısıtlamasını kaldırmaz. Sadece otomatik olarak kabul eder</string>
@@ -1194,9 +1192,7 @@ DeArrow hakkında daha fazla bilgi edinmek için buraya dokunun"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Bildirim panelindeki ve kilit ekranındaki zaman çubuğunu sürüklemeyi engeller</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Yakın zamanda hesap giriş bilgilerinizi değiştirdiyseniz MicroG\'yi kaldırıp yeniden yükleyin.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL yönlendirmelerini atla</string>
-  <string name="morphe_bypass_url_redirects_summary">İzleme bağlantısını atlayarak orijinal URL\'yi doğrudan açar (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Bağlantıları tarayıcıda aç</string>
   <string name="morphe_external_browser_summary">Bağlantıları uygulama içi tarayıcı yerine harici bir tarayıcıda açar</string>

@@ -271,13 +271,11 @@ Limitazioni:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Nascondi le pubblicità del video</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL copiato negli appunti</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL con timestamp copiato negli appunti</string>
-  <string name="morphe_copy_video_url_button_title">Mostra il pulsante Copia URL video</string>
-  <string name="morphe_copy_video_url_button_summary">Tocca per copiare l\'URL del video, tieni premuto per copiare con il timestamp</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Copia il minutaggio per impostazione predefinita</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Inverte le azioni di tocco e tocco prolungato del pulsante \'Copia URL video\'</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Link copiato negli appunti</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Link con indicatore di tempo copiato negli appunti</string>
+  <string name="morphe_copy_video_link_button_title">Mostra il pulsante Copia URL video</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Copia il minutaggio per impostazione predefinita</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Rimuovi la finestra di dialogo sulla discrezione dello spettatore</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Questo non aggira la restrizione di età. Le accetta solo automaticamente</string>
@@ -1194,9 +1192,7 @@ Tocca qui per saperne di più su DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Impedisce di trascinare la barra di avanzamento sulla schermata di blocco e nel pannello delle notifiche</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Se di recente hai modificato i dettagli di accesso al tuo account, disinstalla e reinstalla MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Aggira reindirizzamenti dell\'URL</string>
-  <string name="morphe_bypass_url_redirects_summary">Apre l\'URL originale direttamente, bypassando il link di tracciamento (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Apri link nel browser</string>
   <string name="morphe_external_browser_summary">Apre i link in un browser esterno anziché nel browser in-app</string>

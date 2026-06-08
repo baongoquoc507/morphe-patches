@@ -271,13 +271,11 @@ Teorainneacha:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Folaigh fógraí físe</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL cóipeáilte chuig an ghearrthaisce</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL le stampa ama cóipeáilte chuig an ghearrthaisce</string>
-  <string name="morphe_copy_video_url_button_title">Taispeáin an cnaipe Cóipeáil URL an fhíseáin</string>
-  <string name="morphe_copy_video_url_button_summary">Tapáil chun URL an fhíseáin a chóipeáil, tapáil agus coinnigh síos chun cóipeáil leis an stampa ama</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Cóipeáil stampa ama de réir réamhshocraithe</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Cuireann sé seo ar ais gníomhartha tapála agus tapála-agus-coinnigh an chnaipe \'Cóipeáil URL an fhíseáin\'.</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Nasc cóipeáilte go dtí an ghearrthaisce</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Nasc leis an timestamp cóipeáilte go dtí an ghearrthaisce</string>
+  <string name="morphe_copy_video_link_button_title">Taispeáin an cnaipe cóipeáil nasc an fhíseáin</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Cóipeáil stampa ama de réir réamhshocraithe</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Bain an dialóg rogha lucht féachana</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Ní sheachnaíonn sé seo an srian aoise. Ní ghlacann sé leis go huathoibríoch</string>
@@ -1194,9 +1192,7 @@ Brúigh anseo chun tuilleadh eolais a fháil faoi DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Coscann sé an barra cuardaigh a tharraingt ar an scáileán glasála agus ar an bpainéal fógraí</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Má d’athraigh tú sonraí logála isteach do chuntais le déanaí, ansin díshuiteáil agus athshuiteáil MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Seachain atreoruithe URL</string>
-  <string name="morphe_bypass_url_redirects_summary">Osclaíonn sé an URL bunaidh go díreach, ag seachaint an naisc rianaithe (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Oscail naisc sa bhrabhsála</string>
   <string name="morphe_external_browser_summary">Osclaíonn sé naisc i mbrabhsálaí seachtrach seachas sa bhrabhsálaí san aip</string>

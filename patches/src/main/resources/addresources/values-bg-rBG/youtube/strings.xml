@@ -271,13 +271,13 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Скрийте общни видеореклами</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL е скопиран в клипборда</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL адрес с отметка за време е копиран в клипборда</string>
-  <string name="morphe_copy_video_url_button_title">Покажи бутона „Копирай URL на видеото“</string>
-  <string name="morphe_copy_video_url_button_summary">Докоснете, за да копирате URL адреса на видеото, докоснете и задръжте, за да копирате с времеви печат</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Копира времевия печат по подразбиране</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Обръща действията на докосване и задържане на бутона \"Копиране на URL адреса на видеото\"</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Връзка, копирана в клипборда</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Връзка с времеви печат, копирана в клипборда</string>
+  <string name="morphe_copy_video_link_button_title">Покажи бутона за копиране на връзка към видеото</string>
+  <string name="morphe_copy_video_link_button_summary">Натиснете, за да копирате връзката към видеото, натиснете и задръжте, за да копирате с времеви печат</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Копира времевия печат по подразбиране</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_summary">Обръща действията с натискане и натискане и задържане за бутона „Копиране на връзка към видео“</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Скриване на диалог за възраст</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Това не заобикаля възрастовите ограничения. Просто ги приема автоматично</string>
@@ -1192,9 +1192,9 @@ Second \"item\" text"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Предотвратява плъзгането на лентата за търсене на заключения екран и панела за известия</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Спорт</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Абонации</string>
-  <string name="morphe_bypass_url_redirects_summary">Отваря оригиналния URL адрес директно, заобикаляйки връзката за проследяване (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
+  <string name="morphe_bypass_link_redirects_title">Премахване на пренасочванията на връзки</string>
+  <string name="morphe_bypass_link_redirects_summary">Отваря оригиналната връзка директно, заобикаляйки връзката за проследяване (youtube.com/redirect)</string>
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Запазите видеа</string>
   <string name="morphe_external_browser_summary">Отваря връзки в външен браузър вместо в браузъра в приложението</string>

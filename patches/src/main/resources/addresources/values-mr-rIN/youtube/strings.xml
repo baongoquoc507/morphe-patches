@@ -265,13 +265,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">व्हिडिओ जाहिराती लपवा</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL क्लिपबोर्डवर कॉपी केले</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">टाइमस्टॅम्पसह URL क्लिपबोर्डवर कॉपी केले</string>
-  <string name="morphe_copy_video_url_button_title">व्हिडिओ URL कॉपी बटण दर्शवा</string>
-  <string name="morphe_copy_video_url_button_summary">व्हिडिओ URL कॉपी करण्यासाठी टॅप करा, टाइमस्टॅम्पसह कॉपी करण्यासाठी टॅप करा आणि होल्ड करा</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">डीफॉल्टनुसार टाइमस्टॅम्प कॉपी करा</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">‘व्हिडिओ URL कॉपी करा’ बटणाच्या टॅप आणि टॅप-अँड-होल्ड क्रिया उलटा करा</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">लिंक क्लिपबोर्डवर कॉपी केली</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">टाइमस्टॅम्पसह लिंक क्लिपबोर्डवर कॉपी केली</string>
+  <string name="morphe_copy_video_link_button_title">व्हिडिओ लिंक कॉपी बटण दर्शवा</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">डीफॉल्टनुसार टाइमस्टॅम्प कॉपी करा</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">व्ह्यूअर डिसक्रेसन संवाद काढून टाका</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">हे वय प्रतिबंध टाळत नाही. हे फक्त ते आपोआप स्वीकारते.</string>
@@ -1179,9 +1177,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">लॉक स्क्रीन (Lock screen) आणि सूचना पॅनेलवर (Notification panel) SeekBar ला ड्रॅग (Drag) करण्यापासून प्रतिबंधित (Prevent) करते</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">तुम्ही नुकतेच तुमचे खाते लॉगिन तपशील बदलले असल्यास, MicroG अनइंस्टॉल आणि रीइंस्टॉल करा.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL पुनर्निर्देशन बायपास करा</string>
-  <string name="morphe_bypass_url_redirects_summary">ट्रॅकिंग लिंक (youtube.com/redirect) बायपास करून, मूळ URL थेट उघडते</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">ब्राउझरमध्ये लिंक उघडा</string>
   <string name="morphe_external_browser_summary">इन-ॲप ब्राउझरऐवजी (in-app browser) बाह्य ब्राउझरमध्ये (external browser) लिंक्स उघडते</string>

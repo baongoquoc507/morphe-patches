@@ -271,13 +271,13 @@ Begrænsninger:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Skjul videoannoncer</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL kopieret til udklipsholder</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL med tidsstempel kopieret til udklipsholderen</string>
-  <string name="morphe_copy_video_url_button_title">Vis Kopiér video URL knap</string>
-  <string name="morphe_copy_video_url_button_summary">Tryk for at kopiere video URL, tryk og hold for at kopiere med tidsstempel</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Kopier tidsstempel som standard</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Vender om på tryk- og tryk-og-hold-handlingen for \'Kopier video-URL\'-knappen</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Link kopieret til udklipsholder</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Link med tidsstempel kopieret til udklipsholder</string>
+  <string name="morphe_copy_video_link_button_title">Vis kopiér video URL knap</string>
+  <string name="morphe_copy_video_link_button_summary">Tryk for at kopiere videolinket, tryk og hold for at kopiere med tidsstempel</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Kopier tidsstempel som standard</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_summary">Vender om på tryk- og tryk-og-hold-handlingerne for knappen \'Kopier videolink\'</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Fjern seeradvarselssdialog</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Dette omgår ikke aldersbegrænsningen. Det accepterer den bare automatisk</string>
@@ -1194,9 +1194,9 @@ Tryk her for at lære mere om DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Forhindrer trækning af søgelinjen på låseskærmen og i notifikationspanelet</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Hvis du for nylig har ændret dine kontooplysninger, skal du afinstallere og geninstallere MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Omgå URL omdirigeringer</string>
-  <string name="morphe_bypass_url_redirects_summary">Åbner den originale URL direkte og omgår trackingslinket (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
+  <string name="morphe_bypass_link_redirects_title">Omgå linkomdirigeringer</string>
+  <string name="morphe_bypass_link_redirects_summary">Åbner det originale link direkte og omgår trackingslinket (youtube.com/redirect)</string>
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Åbn links i browser</string>
   <string name="morphe_external_browser_summary">Åbner links i en ekstern browser i stedet for browseren i appen</string>

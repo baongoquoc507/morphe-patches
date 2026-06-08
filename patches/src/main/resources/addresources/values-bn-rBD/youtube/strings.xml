@@ -271,13 +271,13 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">ভিডিও বিজ্ঞাপন লুকান</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">ক্লিপবোর্ডে URL অনুলিপি করা হয়েছে</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">টাইমস্ট্যাম্প সহ URL ক্লিপবোর্ডে অনুলিপি করা হয়েছে</string>
-  <string name="morphe_copy_video_url_button_title">ভিডিও URL কপি বোতাম দেখান</string>
-  <string name="morphe_copy_video_url_button_summary">ভিডিও URL কপি করতে আলতো চাপুন, টাইমস্ট্যাম্প সহ কপি করতে টিপুন এবং ধরে রাখুন</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">ডিফল্টভাবে টাইমস্ট্যাম্প কপি করুন</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">\'ভিডিও URL কপি করুন\' বোতামের ট্যাপ এবং ট্যাপ-এন্ড-হোল্ড অ্যাকশনগুলি বিপরীত করে।</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">ক্লিপবোর্ডে URL অনুলিপি করা হয়েছে</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">লিঙ্কটি ক্লিপবোর্ডে অনুলিপি করা হয়েছে</string>
+  <string name="morphe_copy_video_link_button_title">ভিডিও URL অনুলিপি বোতাম দেখান</string>
+  <string name="morphe_copy_video_link_button_summary">ভিডিও লিঙ্কের প্রতিলিপি করতে ট্যাপ করুন, টাইমস্ট্যাম্প সহ প্রতিলিপি করতে ট্যাপ করে ধরে রাখুন।</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">ডিফল্টভাবে টাইমস্ট্যাম্প কপি করুন</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_summary">\'কপি ভিডিও লিঙ্ক\' বাটনের ট্যাপ এবং ট্যাপ-অ্যান্ড-হোল্ড অ্যাকশনগুলি বিপরীত করে।</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">দর্শকের বিচক্ষণতা ডায়ালগ সরান</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">এটি বয়সের সীমাবদ্ধতাকে বাইপাস করে না। এটা শুধু স্বয়ংক্রিয়ভাবে গ্রহণ করে।</string>
@@ -1193,9 +1193,9 @@ DeArrow সম্পর্কে আরও জানতে এখানে ট�
   <string name="morphe_disable_notification_media_seekbar_summary">লক স্ক্রিন এবং বিজ্ঞপ্তি প্যানেলে Seekbar সরানোর থেকে বিরত করে</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">আপনি যদি সম্প্রতি আপনার অ্যাকাউন্ট লগইন বিশদ পরিবর্তন করে থাকেন, তবে MicroG আনইনস্টল করুন এবং পুনরায় ইনস্টল করুন।</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL পুনঃনির্দেশ বাইপাস করুন</string>
-  <string name="morphe_bypass_url_redirects_summary">ট্র্যাকিং লিঙ্ক (youtube.com/redirect) bypass করে সরাসরি মূল URL খোলে।</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
+  <string name="morphe_bypass_link_redirects_title">লিঙ্ক রিডাইরেক্টগুলি বাইপাস করুন</string>
+  <string name="morphe_bypass_link_redirects_summary">ট্র্যাকিং লিঙ্ক (youtube.com/redirect) বাইপাস করে সরাসরি আসল লিঙ্ক খোলে।</string>
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">লিংক ব্রাউজারে খুলুন</string>
   <string name="morphe_external_browser_summary">ইন-অ্যাপ ব্রাউজারের পরিবর্তে একটি বাহ্যিক ব্রাউজারে লিঙ্ক খোলে।</string>

@@ -271,13 +271,11 @@ Einschränkungen:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Videowerbung ausblenden</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL in Zwischenablage kopiert</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL mit Zeitstempel in die Zwischenablage kopiert</string>
-  <string name="morphe_copy_video_url_button_title">Video-URL-Schaltfläche kopieren anzeigen</string>
-  <string name="morphe_copy_video_url_button_summary">Tippen Sie, um die Video-URL zu kopieren, tippen Sie und halten Sie gedrückt, um sie mit Zeitstempel zu kopieren</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Standardmäßig Zeitstempel kopieren</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Kehrt die Tipp- und Tippen-und-Halten-Aktionen der Schaltfläche „Video-URL kopieren“ um</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Link in Zwischenablage kopiert</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Link mit Zeitstempel in Zwischenablage kopiert</string>
+  <string name="morphe_copy_video_link_button_title">Video-URL-Schaltfläche kopieren anzeigen</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Standardmäßig Zeitstempel kopieren</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Diskretion des Betrachters entfernen</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Dies umgeht nicht die Altersbeschränkung, sondern akzeptiert sie nur automatisch</string>
@@ -1194,9 +1192,7 @@ Tippen Sie hier, um mehr über DeArrow zu erfahren"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Verhindert das Ziehen der Fortschrittsanzeige auf dem Sperrbildschirm und im Benachrichtigungsfeld</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Wenn Sie kürzlich Ihre Kontoanmeldedaten geändert haben, deinstallieren Sie MicroG und installieren Sie es erneut.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">URL-Weiterleitungen umgehen</string>
-  <string name="morphe_bypass_url_redirects_summary">Öffnet die ursprüngliche URL direkt, um den Tracking-Link (youtube.com/redirect) zu umgehen</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Links im Browser öffnen</string>
   <string name="morphe_external_browser_summary">Öffnet Links in einem externen Browser anstelle des In-App-Browsers</string>

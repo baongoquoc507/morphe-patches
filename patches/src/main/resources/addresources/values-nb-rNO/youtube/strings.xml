@@ -271,13 +271,11 @@ Begrensninger:
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">Skjul videoannonser</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL kopiert til utklippstavlen</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">URL med tidsstempel kopiert til utklippstavle</string>
-  <string name="morphe_copy_video_url_button_title">Vis Kopier video-URL-knapp</string>
-  <string name="morphe_copy_video_url_button_summary">Trykk for å kopiere video-URL-en, trykk og hold for å kopiere med tidsstempel</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">Kopier tidsstempel som standard</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">Snu om trykk- og trykk-og-hold-handlingen til «Kopier video-URL»-knappen</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">Koblet til utklippstavlen</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">Koblet til utklippstavlen med tidsstempel</string>
+  <string name="morphe_copy_video_link_button_title">Vis kopier videolenke-knapp</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">Kopier tidsstempel som standard</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">Fjern dialogboks for anbefalt aldersgrense</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">Dette omgår ikke aldersbegrensningen. Den aksepterer den bare automatisk</string>
@@ -1194,9 +1192,7 @@ Trykk her for å lære mer om DeArrow"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">Forhindrer at du drar i søkefeltet på låseskjermen og varslingspanelet</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">Hvis du nylig har endret innloggingsdetaljene for kontoen din, må du avinstallere og reinstallere MicroG.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">Omgå URL-omdirigeringer</string>
-  <string name="morphe_bypass_url_redirects_summary">Åpner den opprinnelige URL-en direkte, og omgår sporingslenken (youtube.com/redirect)</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">Åpne lenker i nettleser</string>
   <string name="morphe_external_browser_summary">Åpner lenker i en ekstern nettleser i stedet for nettleseren i appen</string>

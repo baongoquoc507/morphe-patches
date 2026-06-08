@@ -271,13 +271,11 @@ Second \"item\" text"</string>
   <!-- ad.video.videoAdsPatch -->
   <string name="morphe_hide_video_ads_title">동영상 광고 숨기기</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
-  <!-- interaction.copyvideourlbutton.copyVideoURLButtonPatch -->
-  <string name="morphe_share_copy_url_button_success">URL을 클립보드에 복사하였습니다</string>
-  <string name="morphe_share_copy_url_button_timestamp_success">타임스탬프가 표기된 URL을 클립보드에 복사하였습니다</string>
-  <string name="morphe_copy_video_url_button_title">동영상 URL 복사 버튼 표시하기</string>
-  <string name="morphe_copy_video_url_button_summary">버튼을 탭하여 동영상 URL을 복사할 수 있고, 길게 탭하면 타임스탬프가 표기된 URL이 복사됩니다</string>
-  <string name="morphe_copy_video_url_button_timestamp_title">기본적으로 타임스탬프 복사하기</string>
-  <string name="morphe_copy_video_url_button_timestamp_summary">동영상 URL 복사 버튼의 \'탭하기\'와 \'길게 탭하기\' 동작을 서로 변경합니다</string>
+  <!-- interaction.copyvideolink.copyVideoLinkButtonPatch -->
+  <string name="morphe_share_copy_link_button_success">링크가 클립보드에 복사되었습니다</string>
+  <string name="morphe_share_copy_link_with_timestamp_button_success">타임스탬프가 있는 링크가 클립보드에 복사되었습니다</string>
+  <string name="morphe_copy_video_link_button_title">동영상 URL 복사 버튼 표시하기</string>
+  <string name="morphe_copy_video_link_with_timestamp_button_title">기본적으로 타임스탬프 복사하기</string>
   <!-- interaction.dialog.removeViewerDiscretionDialogPatch -->
   <string name="morphe_remove_viewer_discretion_dialog_title">시청 경고 다이얼로그 제거하기</string>
   <string name="morphe_remove_viewer_discretion_dialog_summary">이 설정은 다이얼로그를 자동으로 허용하기만 하며 연령 제한(성인인증 절차)을 우회할 수 없습니다</string>
@@ -1196,9 +1194,7 @@ DeArrow에 대해 자세히 알아보려면 여기를 탭하세요"</string>
   <string name="morphe_disable_notification_media_seekbar_summary">잠금 화면 및 알림 패널에서 재생바를 드래그하지 못하도록 합니다</string>
   <!-- misc.gms.accountCredentialsInvalidTextPatch -->
   <string name="microg_offline_account_login_error">최근에 계정 로그인 정보를 변경했다면 MicroG를 제거하고 다시 설치하세요.</string>
-  <!-- misc.links.bypassURLRedirectsPatch -->
-  <string name="morphe_bypass_url_redirects_title">리다이렉션 없이 링크 바로 열기</string>
-  <string name="morphe_bypass_url_redirects_summary">앱 내에서 외부 링크를 열 경우에 추적 링크(youtube.com/redirect)을 거치지 않고 연결됩니다</string>
+  <!-- misc.links.bypassLinkRedirectsPatch -->
   <!-- misc.links.openLinksExternallyPatch -->
   <string name="morphe_external_browser_title">외부 브라우저 사용하기</string>
   <string name="morphe_external_browser_summary">앱 내에서 외부 링크를 열 경우에 내부 브라우저가 아닌 외부 브라우저를 사용합니다</string>
